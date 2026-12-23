@@ -22,6 +22,16 @@ Why Gothenburg: the keeper's books now cover very large cities and capitals only
 second-largest city in Sweden, comes after books on Oslo, Copenhagen, Helsinki and other
 European capitals and large cities.
 
+A new pass on 1 November 2026 read the 16 news items the City published from 23 to 30 October and
+added four bets; the City's short notices about street works of a few days stayed out.
+
+A new pass on 6 November 2026 read the 16 news items the City published from 2 to 6 November and
+added one bet; a library renovation already in the book and works of a few nights stayed out.
+
+A new pass on 12 November 2026 read the 22 news items the City published from 10 to 12 November and
+added four bets (two swimming halls, Frölundabadet, the Brunnsbo tram line, houses at Lemmingvallen);
+notices about street works and events stayed out.
+
 Sources: Göteborgs Stad (goteborg.se, Aktuelltarkiv), the City's archive of news items
 (“Aktuelltarkiv”, in Swedish), written by the City and its administrations (among them the land
 development, urban environment, and sports and associations administrations) and by its committees

@@ -23,6 +23,8 @@ beleg_ausgang: null
 vermerke:
   - am: 2026-10-04
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle abgerufen 04.10.2026."
+  - am: 2026-11-26
+    text: "Vermerk, keine Auflösung (Dauerlauf, PT-NIE 26.11.2026). wsw-online.de nicht lesbar: holen.py bekam die robots.txt nicht (Verbindung ohne Antwort geschlossen), darum kein Abruf. Zwei Websuchen am 26.11.2026 (Gesellschaft der Stadtwerke Solingen, Remscheid, Wuppertal; Gründung Oktober 2026) fanden keine Meldung zu Gründung, Notartermin oder Verschiebung. Name der Gesellschaft weiter ungeklärt, Handelsregister nicht abgefragt. Kein Beleg. Offen; Nachblick über Pressemeldungen der drei Stadtwerke und Registerbekanntmachungen bis 31.12.2026, sonst Entscheidung des Halters."
 ---
 
 ## Kontext

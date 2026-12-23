@@ -97,6 +97,12 @@ keeper keeps a local copy fetched on 26 October 2026 and gives the SHA-256 check
 2026. Quotes were checked against the text after removing markup, decoding entities and collapsing
 repeated spaces.
 
+Second reading, 1 November 2026: the keeper read the City's list of releases back to 19 October 2026
+and 13 of the releases in full, under the same rules. Four became bets (bologna-2026-014 to -017).
+“Con l'obiettivo” (with the aim) and “è previsto” (is planned) count as a reservation; “nel 2028” (in
+2028) is read as by 31 December 2028. These four sources have no Wayback Machine copy; the keeper
+holds a local copy of each, fetched on 1 November 2026, with its SHA-256 in the bet.
+
 The "Computer" in this book is a language model (Claude, Anthropic) with access to public
 sources, not special software. It stands in the same list as the City, under the same rules.
 

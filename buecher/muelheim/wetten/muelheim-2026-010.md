@@ -25,6 +25,12 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard reihum, Mülheim zweiter Durchgang: Übersicht „Aktuelle Meldungen“ der Stadt am 28.10.2026 gelistet, Meldungen vom 05.–27.10.2026 gelesen, nur diese und muelheim-2026-011 mit prüfbarem Termin; robots.txt von cms.muelheim-ruhr.de erlaubt die Meldungen). Quelle am 28.10.2026 zweimal abgerufen, beide Abrufe byte-gleich, Zitat wörtlich."
   - am: 2026-10-28
     text: "Archiv: keine Kopie im Internet Archive (Sichern derzeit nicht freigegeben). Der Halter hat eine lokale Kopie der am 28.10.2026 abgerufenen Quelle, recherche/belege/2026-10-28-muelheim-dickswall-ampel.html, SHA-256 c91d0e67c16ce16a5917d042aa2270e1815367d5f454e07c87663c7bfcdc5164."
+  - am: 2026-11-06
+    text: "Vorab-Prüfgang vor dem Prüftag 09.11.2026 (Dauerlauf, Mülheim dritter Durchgang): Quelle am 06.11.2026 erneut abgerufen, Meldungstext bis auf die Fußzeile gleich dem 28.10.2026, letztes Update weiter vom 19.10.2026 („in der ersten Novemberwoche in Betrieb“); keine neue Meldung zur Ampel in der Übersicht bis 05.11.2026. Kein Beleg für Ja oder Nein, offen. Lokale Kopie recherche/belege/2026-11-06-muelheim-dickswall.html, SHA-256 d7be869be3fe3305aafe6d061e90b4ef1365a0bd76dfaeccb04604b9a58556cb."
+  - am: 2026-11-09
+    text: "Prüftag 09.11.2026 (Dauerlauf): nicht aufgelöst, offen. Quelle am 09.11.2026 erneut abgerufen (lokale Kopie recherche/belege/2026-11-09-muelheim-dickswall.html, SHA-256 e33586078e2e377aae814408691dc121d59d9516b7ace3aa3792662294d58e86), letztes Update weiter vom 19.10.2026; Übersicht „Aktuelle Meldungen“ am 09.11.2026 ~04:20 byte-gleich mit 07.11.2026, keine Meldung zur Ampel; Websuche ohne Treffer. Kein Beleg für Ja oder Nein."
+  - am: 2026-11-12
+    text: "Nachfassen 12.11.2026 (Dauerlauf, PT13): weiter offen. Übersicht „Aktuelle Meldungen“ (https://cms.muelheim-ruhr.de/rathaus/aktuelles/aktuelle-meldungen, abgerufen 12.11.2026, SHA-256 53ff678c5229bfb2f2773f73ce05fa2c2e134bb516934bbeae24376ad7b25f10) hat neu nur „Neue Ampelanlage an der Kaiser-Wilhelm-Straße in Betrieb“; diese Meldung (abgerufen 12.11.2026, SHA-256 3b397102b8f904913834465cfd2628b6565e258cb48a5b59c43757553ac2ab4d) betrifft eine Fußgängerampel in Styrum, nicht die Kreuzung Tourainer Ring / Dickswall. Zur Dickswall-Ampel weiter kein Beleg für Ja oder Nein."
 ---
 
 ## Kontext

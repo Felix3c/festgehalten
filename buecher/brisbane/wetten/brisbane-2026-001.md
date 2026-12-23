@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Brisbane book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-25 and again on 2026-10-27."
   - am: 2026-10-27
     text: "Archive: no Wayback copy with this wording yet; saving was not possible on 2026-10-27. The keeper keeps a local copy of the live page fetched on 2026-10-27 (not published), SHA-256 of its text (main content, markup removed, spaces collapsed) 775e9c0c75e3ebd8428b5f2af3b2a7ac8381bddab555d140e22b7b20d85dd48c."
+  - am: 2026-11-08
+    text: "Check day 2026-11-08 (Dauerlauf): project page (SHA-256 fba318d4…, “The library will reopen on Saturday 7 November 2026”, status “In progress”) and library location page (d9ee4f28…, “set to reopen on Saturday 7 November at 10.30am”) fetched via holen.py; both still read as announcements. Web search on 2026-11-08 found the Council event listing for the official reopening but no report that it took place. No proof, open; not resolved."
 ---
 
 ## Context

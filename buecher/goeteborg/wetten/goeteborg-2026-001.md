@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Gothenburg book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-23 (checked live once more on 2026-10-23 at 05:26 UTC, before building this book: still there word for word)."
   - am: 2026-10-23
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261023045757/https://goteborg.se/wps/portal/aktuelltarkiv?id=85e5213d-8bed-434a-a8ce-953fe7a58541 (saved and checked by the keeper on 2026-10-23; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-23 (not published), SHA-256 2841e32a574d4c845cd314c479ff82552dc9253daab5a7bf8a2052dd9d66a1bd."
+  - am: 2026-11-04
+    text: "Prüftag, offen gelassen. Die Einladung (abgerufen 04.11.2026, SHA-256 72b4cd50…) steht unverändert mit dem Satz „som invigs 3 november“, Titel jetzt mit „fika“. Eine Websuche am 04.11. fand keine Meldung über die Eröffnung oder eine Absage. Eine Einladung belegt die Eröffnung nicht. Frist für einen Beleg laut Lesart: 31.01.2027."
 ---
 
 ## Context

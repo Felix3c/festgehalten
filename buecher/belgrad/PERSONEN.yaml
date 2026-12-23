@@ -1,0 +1,63 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: belgrad-2026-002
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-003
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-006
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-007
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-008
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-009
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-011
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-012
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-013
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-014
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-015
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-016
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-017
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-018
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16
+  - id: belgrad-2026-020
+    name: "Aleksandar Šapić"
+    amt: "Mayor of Belgrade"
+    zugeordnet_am: 2026-11-16

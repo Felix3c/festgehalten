@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Zaragoza book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-23."
   - am: 2026-10-23
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261023032317/https://www.zaragoza.es/sede/servicio/noticia/357668 (saved and checked by the keeper on 2026-10-23; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-23 (not published), SHA-256 c1e98ae7ad0f2ab64ff937b7259df6c0c1d98af1b72d8e0db22a2f37073157de."
+  - am: 2026-11-16
+    text: "Not yet resolved (check day 2027-01-01). On 2026-11-12 the City said of section 2: \"Con toda la obra civil de este sector concluida desde el pasado mes de septiembre , los operarios centran ahora sus esfuerzos en completar la renaturalización de los taludes y paseos , un ritmo que permitirá poner el punto final a las obras de este ámbito a finales de este 2026 .\" (https://www.zaragoza.es/sede/servicio/noticia/365967, checked word for word by the keeper on 2026-11-16; local copy SHA-256 896f0a18256a0962b487b6142335663204677a0a1ed195197f7de48e5ee4487e, not published; no archive copy yet). The City repeats the end of 2026 for finishing the works; the item does not name an inauguration date and does not change the bet."
 ---
 
 ## Context

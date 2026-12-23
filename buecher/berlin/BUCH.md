@@ -35,6 +35,24 @@ Koalitionsverhandlungen gestimmt; die SPD Berlin schreibt auf ihrer Seite „Sta
 sprachen sich ebenfalls für die Aufnahme von Koalitionsverhandlungen aus, die Linke wird am 31. Oktober entscheiden.“
 (https://spd.berlin/magazin/aktuelles/stand-der-gespraeche/, abgerufen 27.10.2026, lokale Kopie SHA-256
 6b559eda506dc18ca745f298983e6a4eeb9306349ee7338de773122bda75d671). Bis zum Beschluss der Linken bleiben alle Wetten offen.
+Stand 01.11.2026: Die Linke hat am 31.10.2026 zugestimmt. ZDFheute schreibt wörtlich: „Die Berliner Linke hat bei ihrem
+Parteitag für Koalitionsverhandlungen mit SPD und Grünen gestimmt.“
+(https://www.zdfheute.de/politik/deutschland/berlin-linke-gruene-spd-koalitionsverhandlungen-wahl-100.html, 31.10.2026,
+abgerufen 01.11.2026, lokale Kopie SHA-256 6762f989228d2166f1809ab41e6bd84e72ccf3b808dc94a01d9e5d2d236e3f52; die Seiten
+der Linken und der SPD Berlin lassen den Abruf nicht zu). Damit bleiben alle Wetten offen. Eine Regierung ist das noch
+nicht: Die Bedingung oben gilt weiter, bis ein Koalitionsvertrag vorliegt. Zusagen aus dem Vertrag werden neue Wetten.
+Stand 11.11.2026: Ein Koalitionsvertrag liegt nicht vor; verhandelt wird noch. Die Terminseite der Berliner Grünen nennt
+für eine Sitzung am 10.11.2026 wörtlich: „Tagesordnung: Update Koalitionsverhandlungen“
+(https://gruene.berlin/ueber-uns/kontakt-service/termine, abgerufen 11.11.2026, lokale Kopie SHA-256
+210ef22eb37bd4b065ef4b63694419e91b563038fb9fcb349611853a47a94a82). Die neueste Nachricht der Grünen auf ihrer Startseite
+ist vom 03.11.2026 und betrifft die Pressestelle, nicht den Vertrag. rbb24 und tagesschau.de lassen den Abruf nicht zu,
+die SPD Berlin antwortet mit HTTP 403. Alle Wetten bleiben offen.
+Stand 18.11.2026: Ein Koalitionsvertrag ist weiter nicht veröffentlicht. Die neueste Nachricht auf der Seite der
+Berliner Grünen ist weiter die vom 03.11.2026 zur Pressestelle (https://gruene.berlin/, abgerufen 18.11.2026, lokale
+Kopie SHA-256 fd02cc4d6d7aefa4e391fc3e29306a6b0e0b2be191094164d9831c6d0f2c0a61). Die Startseite des Abgeordnetenhauses
+nennt keine Wahl des Regierenden Bürgermeisters (https://www.parlament-berlin.de/, abgerufen 18.11.2026, SHA-256
+423b94473ff247677719a3964133c93e1346953903c6b5422c736289b14b4cbe). Die Pressemitteilungen des Senats auf berlin.de
+lassen den Abruf nicht zu. Alle Wetten bleiben offen.
 
 Lesarten für ungefähre Fristen: „Mitte“ eines Jahres heißt bis 30.06., „im Jahr“ und „bis“ eines Jahres heißen bis
 31.12. dieses Jahres. Die Lesart steht zusätzlich in jeder Wette.

@@ -31,6 +31,10 @@ sentences became 22 bets; two sentences name two deadlines and give two bets eac
 external communication unit). The date a statement was said is the date printed on the item
 (“Publicēts”).
 
+A new pass on 1 November 2026 read the seven news items changed from 29 to 30 October and added
+one bet, on the heat tariff from 1 December; the lorry routing at Kundziņsala from 1 January 2027
+stayed out, as a traffic order at the checkpoints of the Freeport.
+
 Left out on purpose: items written by other bodies, even when the City owns them (the Freeport of
 Riga, Rīgas satiksme, Rīgas ūdens, the Riga Investment and Tourism Agency), and joint plans with
 the State; deadlines of calls, consultations and applications; events; traffic orders and road

@@ -25,6 +25,10 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard Nürnberg-Buch; Regel Großstadt-Bücher Felix 05.10./17.10.2026); Quelle gelesen und am 24.10.2026 (~05:20 MESZ) abgerufen, Zitat wörtlich gegen den Text geprüft."
   - am: 2026-10-24
     text: "Archiv: https://web.archive.org/web/20260814070101/https://www.nuernberg.de/presse/mitteilungen/pm_27977.html (am 24.10.2026 geprüft, die Kopie enthält das Zitat wörtlich). Der Halter hat eine lokale Kopie der am 24.10.2026 abgerufenen Quelle (nur privat, nicht veröffentlicht), SHA-256 7d6a7953cc3e583837d90891d5ee895ed73b0c9a7f7c2286fef31ed6f28e9917."
+  - am: 2026-11-01
+    text: "Am Prüftag 01.11.2026 nachgesehen, offen, kein Beleg in eine Richtung. Die Mitteilung vom 13.08. ist unverändert (gleiche SHA-256 wie am 24.10.). Die Projektseite von Sör (https://www.nuernberg.de/internet/soer_nbg/strindbergstrasse.html, Abruf 01.11. ~11:30, SHA-256 d9d074b6aa752bb2289388db33bc1e349c0c1be278a7b4cddc1b9b1778f7c8b9) nennt für die Bauabschnitte 3 und 4 weiter „01.-30.10.“ und danach „Nach Abschluss der Bauarbeiten bringt SÖR noch die Rotmarkierungen sowie die Beschilderung für Fahrradstraße an“; eine Fertigmeldung steht dort nicht. Weder Meldung noch datiertes Foto gefunden; die Übersicht /presse/mitteilungen/ gibt uns HTTP 403, das wurde nicht umgangen. Nächste Suche ab dem ersten Werktag."
+  - am: 2026-11-03
+    text: "Am 03.11.2026 (~18:00 MEZ) erneut nachgesehen, offen, kein Beleg in eine Richtung. Projektseite von Sör neu abgerufen (SHA-256 db44d012c481003140f7221d8e53d0985ef9df5d509a01597d036d2a06b0b3f0); sichtbarer Text bis auf zwei neue Straßennamen in der Seitennavigation gleich dem 01.11., weiter „01.-30.10.“ für die Abschnitte 3 und 4 und keine Fertigmeldung. Websuche ohne Fertigmeldung oder datiertes Foto. /presse/mitteilungen/ nicht erneut versucht (am 01.11. HTTP 403)."
 ---
 
 ## Kontext

@@ -27,6 +27,8 @@ vermerke:
     text: "Archive: no Wayback copy (not attempted, as on 2026-10-25). The keeper keeps a local copy of the source fetched on 2026-10-30 (not published), SHA-256 d768e2989836872a8244a294a79d95d29d9e7b0741e0d83089513c50818a73cd."
   - am: 2026-10-31
     text: "The City Assembly approved the proposal at its session of 30 October 2026 with 17 votes in favour and 11 abstentions, according to 24.hu (Dienes Gábriel, citing MTI, 30 October 2026, https://24.hu/fn/gazdasag/2026/10/30/karacsony-budapest-regionalis-bkk/), which also calls this only the first step: laws, decrees and company steps are still needed. No City or register source read yet, so the question stays open. The keeper keeps a local copy (not published), SHA-256 6524758abd0d214b0bd720973bd9fb9e7b51d497611d153e13c91b3b9513d4e0."
+  - am: 2026-11-20
+    text: "City news item of 16 November 2026 (https://budapest.hu/hirek/2026/11/16/regionalis-kozlekedesszervezo-vallalatta-alakul-a-bkk): the Mayor and the minister signed the agreement on 12 November 2026; the item says “A Budapesti Várostérségi Közlekedési Központ 2027. január 1-jén kezdi meg működését.” This repeats the commitment and does not resolve the question. The board decision announced for December is budapest-2026-017. Local copy (not published), SHA-256 a70d4c084e25223913977a6c7233d3f62fbd032aecc87a20592e51eb82259b46."
 ---
 
 ## Context

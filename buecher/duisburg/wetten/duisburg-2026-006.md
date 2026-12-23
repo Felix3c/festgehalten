@@ -23,6 +23,8 @@ beleg_ausgang: null
 vermerke:
   - am: 2026-10-03
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle abgerufen 03.10.2026."
+  - am: 2026-11-08
+    text: "Quelle antwortet seit der Sonntags-Probe 08.11.2026 mit HTTP 404 (01.11. noch erreichbar). Archiv: https://web.archive.org/web/20261003214851/https://www.wb-duisburg.de/ueber-uns/presse/pressemitteilungen/rheinpark-duisburg-wird-grossbaustelle-bis-2027 (Kopie vom 03.10.2026), am 08.11.2026 abgerufen, Zitat wörtlich enthalten, SHA-256 der Abrufkopie ad9076c3ce25ed719b0f22591a91d3f7085ecf9474cd82879251f1fefeec0ae9."
 ---
 
 ## Kontext

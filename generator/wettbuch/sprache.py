@@ -18,6 +18,9 @@ TEXTE: dict[str, dict[str, str]] = {
         "feed_titel": "neu aufgelöst",
         "fuss_format": "festgehalten-Format v1 · gebaut {zeit}",
         "ersetzt_durch": "ersetzt durch",
+        "zurueckgezogen_status": "von uns zurückgezogen am {datum}",
+        "zurueckgezogen_satz": "Von uns zurückgezogen am {datum}, weil: {grund} Die Wette bleibt hier stehen, "
+                               "wird aber nicht aufgelöst und nicht gewertet.",
         "offen": "offen",
         "beleg_gesucht": "Beleg gesucht, zuletzt {datum}",
         "ja": "ja",
@@ -62,11 +65,28 @@ TEXTE: dict[str, dict[str, str]] = {
         "feed_nein": "Nein",
         "zitat_auf": "„",
         "zitat_zu": "“",
+        "personen": "Bürgermeister und Amtspersonen",
+        "personen_satz": "Zusagen, bei denen die Person selbst spricht oder zitiert wird.",
+        "person": "Person",
+        "amt": "Amt",
+        "bis": "bis",
+        "amtszeit_beleg": "Beleg Amtsende",
+        "zusagen": "Zusagen",
+        "gehalten": "gehalten",
+        "gebrochen": "gebrochen",
+        "sonstige": "sonstige",
+        "person_hinweis": "Nur Aussagen im Amt, gemessen an den eigenen Worten. Gehalten oder gebrochen heißt: "
+                          "Die Ja/Nein-Frage wurde mit Beleg aufgelöst. Das ist kein Urteil über die Person. "
+                          "Sonstige: Zahl-Wetten, verfallen, strittig, ersetzt oder zurückgezogen.",
+        "zusagen_von": "Zusagen von",
     },
     "en": {
         "feed_titel": "newly resolved",
         "fuss_format": "festgehalten format v1 · built {zeit}",
         "ersetzt_durch": "replaced by",
+        "zurueckgezogen_status": "withdrawn by us on {datum}",
+        "zurueckgezogen_satz": "Withdrawn by us on {datum}, because: {grund} The bet stays listed here, "
+                               "but will not be resolved or scored.",
         "offen": "open",
         "beleg_gesucht": "evidence searched, last on {datum}",
         "ja": "yes",
@@ -111,17 +131,33 @@ TEXTE: dict[str, dict[str, str]] = {
         "feed_nein": "No",
         "zitat_auf": "“",
         "zitat_zu": "”",
+        "personen": "Mayors and office holders",
+        "personen_satz": "Pledges where the person speaks or is quoted directly.",
+        "person": "Person",
+        "amt": "Office",
+        "bis": "until",
+        "amtszeit_beleg": "Source for end of term",
+        "zusagen": "Pledges",
+        "gehalten": "kept",
+        "gebrochen": "broken",
+        "sonstige": "other",
+        "person_hinweis": "Only statements made in office, measured against their own words. Kept or broken means: "
+                          "the yes/no question was resolved with evidence. This is no judgement of the person. "
+                          "Other: number bets, lapsed, disputed, replaced or withdrawn.",
+        "zusagen_von": "Pledges by",
     },
 }
 
 # Feste Werte aus Format v1, nur für die Anzeige. Deutsch zeigt sie wie bisher roh.
 WERTE: dict[str, dict[str, str]] = {
     "de": {k: k for k in ("ja_nein", "punkt", "angekuendigt", "voraussichtlich", "geschaetzt",
-                          "zitiert", "hinterlegt", "verfallen", "strittig", "ersetzt", "offen", "aufgeloest")},
+                          "zitiert", "hinterlegt", "verfallen", "strittig", "ersetzt", "offen", "aufgeloest",
+                          "zurueckgezogen")},
     "en": {"ja_nein": "yes/no", "punkt": "number", "angekuendigt": "announced",
            "voraussichtlich": "expected", "geschaetzt": "estimated", "zitiert": "quoted",
            "hinterlegt": "filed", "verfallen": "lapsed", "strittig": "disputed",
-           "ersetzt": "replaced", "offen": "open", "aufgeloest": "resolved"},
+           "ersetzt": "replaced", "offen": "open", "aufgeloest": "resolved",
+           "zurueckgezogen": "withdrawn"},
 }
 
 

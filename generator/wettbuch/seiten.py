@@ -11,7 +11,7 @@ from pathlib import Path
 
 import markdown
 
-from . import feed, sprache
+from . import feed, personen, sprache
 FEED_MAX = feed.FEED_MAX
 
 STIL = Path(__file__).with_name("stil.css")
@@ -85,6 +85,9 @@ def _status_text(w: dict, sp: str = sprache.STANDARD) -> str:
     s = w["_bewertung"]["status"]
     if s == "ersetzt":
         return f'<span class="status mute">{t["ersetzt_durch"]} {_e(w.get("ersetzt_durch", ""))}</span>'
+    if s == "zurueckgezogen":
+        am = datum((w.get("zurueckgezogen") or {}).get("am"), sp)
+        return f'<span class="status mute">{_e(sprache.t(sp, "zurueckgezogen_status", datum=am))}</span>'
     if s == "offen":
         gesucht = w["_bewertung"].get("zuletzt_gesucht")
         if gesucht:
@@ -137,11 +140,54 @@ def _wettenliste_html(wetten: list[dict], tiefe: int, sp: str = sprache.STANDARD
     return "\n".join(z)
 
 
+def _amt_text(amt: str, bis: dict | None, sp: str, trenner: str = " (") -> str:
+    """GU-BM (Felix 750): „Oberbürgermeisterin (bis 31.10.2025)“, ohne Amtsende nur das Amt."""
+    if not bis:
+        return amt
+    return f"{amt}{trenner}{_texte(sp)['bis']} {datum(bis['bis'], sp)}" + (")" if trenner == " (" else "")
+
+
+def _aemter_text(e: dict, sp: str) -> str:
+    return ", ".join(_amt_text(a, e.get("amt_bis", {}).get(a), sp) for a in e["aemter"])
+
+
+def _personen_tabelle_html(liste: list[dict], tiefe: int, sp: str = sprache.STANDARD) -> str:
+    p = "../" * tiefe
+    t = _texte(sp)
+    z = [f'<div class="tabelle-wrap"><table><thead><tr><th>{t["person"]}</th><th>{t["amt"]}</th>'
+         f'<th class=zahl>{t["zusagen"]}</th><th class=zahl>{t["gehalten"]}</th>'
+         f'<th class=zahl>{t["gebrochen"]}</th><th class=zahl>{t["offen"]}</th>'
+         f'<th class=zahl>{t["sonstige"]}</th></tr></thead><tbody>']
+    for e in liste:
+        z.append(f'<tr><td><a href="{p}person/{_e(e["slug"])}.html">{_e(e["name"])}</a></td>'
+                 f'<td>{_e(_aemter_text(e, sp))}</td><td class=zahl>{e["zusagen"]}</td>'
+                 f'<td class=zahl>{e["gehalten"]}</td><td class=zahl>{e["gebrochen"]}</td>'
+                 f'<td class=zahl>{e["offen"]}</td><td class=zahl>{e["sonstige"]}</td></tr>')
+    z.append("</tbody></table></div>")
+    return "\n".join(z)
+
+
+def _person_html(e: dict, sp: str = sprache.STANDARD) -> str:
+    t = _texte(sp)
+    belege = [f'<a href="{_e(b["beleg"])}">{t["amtszeit_beleg"]}: {_e(a)}</a>'
+              for a, b in sorted(e.get("amt_bis", {}).items()) if b.get("beleg")]
+    return "\n".join([f"<h1>{_e(e['name'])}</h1>",
+                      f'<p class="mute">{_e(_aemter_text(e, sp))}</p>',
+                      *([f'<p class="mute">{" · ".join(belege)}</p>'] if belege else []),
+                      _personen_tabelle_html([e], 1, sp),
+                      f'<p class="mute">{t["person_hinweis"]}</p>',
+                      f"<h2>{t['zusagen_von']} {_e(e['name'])}</h2>",
+                      _wettenliste_html(e["wetten"], 1, sp)])
+
+
 def _wette_html(w: dict, sp: str = sprache.STANDARD) -> str:
     b = w["_bewertung"]
     t = _texte(sp)
+    p = personen.person_von(w)
+    person = (f' · <a href="../person/{slug(str(p["name"]).strip())}.html">{_e(p["name"])}</a> ({_e(_amt_text(str(p.get("amt", "")), {"bis": p["amt_bis"]} if p.get("amt_bis") else None, sp, ", "))})'
+              if p else "")
     z = [f"<h1>{_e(w['frage'])}</h1>",
-         f'<p><strong>{_e(w["institution"])}</strong> · {_e(w["gesagt_von"])} · {t["gesagt_am"]} '
+         f'<p><strong>{_e(w["institution"])}</strong> · {_e(w["gesagt_von"])}{person} · {t["gesagt_am"]} '
          f'{datum(w["gesagt_am"], sp)} · <a href="{_e(w["quelle"])}">{t["quelle"]}</a></p>',
          f"<blockquote>{_e(w['zitat'])}</blockquote>",
          f"<p>{t['typ']}: {_e(sprache.wert(w['typ'], sp))} · {t['pruefung_ab']} {datum(w['pruefung_am'], sp)} · "
@@ -158,6 +204,10 @@ def _wette_html(w: dict, sp: str = sprache.STANDARD) -> str:
         e = _e(w["ersetzt_durch"])
         link = f'<a href="{e}.html">{e}</a>'
         z.append(f"<p>{t['ersetzt_satz'].replace('{link}', link)}</p>")
+    if b["status"] == "zurueckgezogen":
+        z_ = w["zurueckgezogen"]
+        satz = sprache.t(sp, "zurueckgezogen_satz", datum=datum(z_.get("am"), sp), grund=str(z_.get("grund", "")).strip())
+        z.append(f'<p class="hinweis"><strong>{_e(satz)}</strong></p>')
     if b["status"] == "aufgeloest":
         naeher = f' · {t["naeher_dran"]}: <strong>{_e(b["naeher_dran"])}</strong>' if b["naeher_dran"] else ""
         z.append(f'<p>{t["aufgeloest_am"]} {datum(w["aufgeloest_am"], sp)} · '
@@ -212,12 +262,16 @@ def seiten_schreiben(meta: dict, bewertet: dict, ausgabe: Path, build_zeit: str,
 
     sp = sprache.von_meta(meta)
     t = _texte(sp)
+    personen_liste = personen.sammeln(bewertet["wetten"])
+    personen_teil = ([f"<h2>{t['personen']}</h2>", f'<p class="mute">{t["personen_satz"]}</p>',
+                      _personen_tabelle_html(personen_liste, 0, sp)] if personen_liste else [])
     lizenz = f' · {t["lizenz"]} {_e(meta["lizenz"])}' if meta.get("lizenz") else ""
     koerper = [f"<h1>{_e(titel)}</h1>",
                f'<p class="mute">{t["halter"]}: {_e(meta.get("halter", ""))} · {t["seit"]} {datum(meta.get("seit"), sp)} · '
                f'{t["format"]} {_e(meta.get("format", ""))}{lizenz}</p>',
                _markdown_sicher(meta.get("_text", "")),
                f"<h2>{t['rangliste']}</h2>", _tabelle_html(bewertet["tabelle"], bewertet["rang_ab"], sp),
+               *personen_teil,
                f"<h2>{t['alle_wetten']}</h2>", _wettenliste_html(bewertet["wetten"], 0, sp),
                f'<p class="mute">{sprache.t(sp, "abonnieren")}</p>']
     schreib("index.html", _seite(sprache.t(sp, "rangliste"), "\n".join(koerper), 0, build_zeit, titel,
@@ -230,6 +284,12 @@ def seiten_schreiben(meta: dict, bewertet: dict, ausgabe: Path, build_zeit: str,
         schreib(f"institution/{slug(inst)}.html",
                 _seite(inst, "\n".join(koerper), 1, build_zeit, titel, fuss_links, sp))
 
+    if personen_liste:
+        (ausgabe / "person").mkdir(exist_ok=True)
+    for e in personen_liste:
+        schreib(f"person/{e['slug']}.html",
+                _seite(e["name"], _person_html(e, sp), 1, build_zeit, titel, fuss_links, sp))
+
     for w in bewertet["wetten"]:
         schreib(f"wette/{w['id']}.html",
                 _seite(w["frage"], _wette_html(w, sp), 1, build_zeit, titel, fuss_links, sp))
@@ -237,7 +297,12 @@ def seiten_schreiben(meta: dict, bewertet: dict, ausgabe: Path, build_zeit: str,
     daten = {"format": "v1", "titel": titel, "halter": meta.get("halter"), "gebaut": build_zeit,
              "seit": _json_faehig(meta.get("seit")), "kontakt": meta.get("kontakt"),
              "lizenz": meta.get("lizenz"),
-             "tabelle": bewertet["tabelle"], "wetten": _json_faehig(bewertet["wetten"])}
+             "tabelle": bewertet["tabelle"], "wetten": _json_faehig(bewertet["wetten"]),
+             "personen": [{"name": e["name"], "aemter": e["aemter"], "zusagen": e["zusagen"],
+                           "gehalten": e["gehalten"], "gebrochen": e["gebrochen"], "offen": e["offen"],
+                           "sonstige": e["sonstige"], "wetten": [w["id"] for w in e["wetten"]],
+                           **({"amt_bis": _json_faehig(e["amt_bis"])} if e.get("amt_bis") else {})}
+                          for e in personen_liste]}
     schreib("wettbuch.json", json.dumps(daten, ensure_ascii=False, indent=2))
     return geschrieben
 
@@ -290,7 +355,7 @@ def uebersicht_schreiben(buecher: list[dict], ausgabe: Path, build_zeit: str,
                "<th class=zahl>davon sonstige</th></tr></thead><tbody>"
                + "".join(_uebersicht_zeile_html(b) for b in sortiert)
                + "</tbody></table></div>"
-               '<p class="mute">Sonstige: ersetzte Einträge (FORMAT.md §1.3.3), verfallen oder strittig.</p>')
+               '<p class="mute">Sonstige: ersetzte Einträge (FORMAT.md §1.3.3), verfallen, strittig oder von uns zurückgezogen.</p>')
     koerper = ("<h1>festgehalten</h1>"
                "<p>Institutionen an ihren eigenen Prognosen messen. Jedes Buch ist ein Ordner; "
                "das Format ist offen — FORMAT.md.</p>" + tabelle + "\n"

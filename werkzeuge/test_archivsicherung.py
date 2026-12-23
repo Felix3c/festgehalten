@@ -1,5 +1,6 @@
 """Tests für die Archivsicherung (ohne Netz)."""
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -228,3 +229,135 @@ def test_luecken_listet_ohne_netz_und_meldet_exit_1(tmp_path, monkeypatch, capsy
     assert "x-2" in capsys.readouterr().out
     a.tabelle_schreiben(tab, {i: {"id": i, "status": "ok"} for i in ("x-1", "x-2")})
     assert a.main([str(buch), "--tabelle", str(tab), "--luecken"]) == 0
+
+
+# --- GU-WA 10.11.2026: Auswahl nach Prüftag/ids und Beleg-Meldungen sichern ---
+
+def _wette_datei(ordner, wid, pruefung, ausgang="null"):
+    (ordner / f"{wid}.md").write_text(
+        f"---\nid: {wid}\nquelle: https://example.org/{wid}\nzitat: \"x\"\n"
+        f"pruefung_am: {pruefung}\nausgang: {ausgang}\n---\n", encoding="utf-8")
+
+
+def test_wetten_sammeln_liest_pruefung_und_ausgang(tmp_path):
+    _wette_datei(tmp_path, "w-1", "2026-11-20")
+    w = a.wetten_sammeln([tmp_path])[0]
+    assert (w["pruefung_am"], w["offen"]) == ("2026-11-20", True)
+
+
+def test_faellig_bis_nimmt_nur_offene_mit_pruefung_bis_stichtag(tmp_path):
+    _wette_datei(tmp_path, "w-1", "2026-11-20")
+    _wette_datei(tmp_path, "w-2", "2026-12-11")
+    _wette_datei(tmp_path, "w-3", "2026-11-05", ausgang="ja")
+    _wette_datei(tmp_path, "w-4", "2026-12-10")
+    ids = [w["id"] for w in a.faellig_bis(a.wetten_sammeln([tmp_path]), "2026-12-10")]
+    assert ids == ["w-1", "w-4"]
+
+
+def test_nur_ids_waehlt_genau_die_genannten(tmp_path):
+    for i in ("w-1", "w-2", "w-3"):
+        _wette_datei(tmp_path, i, "2026-11-20")
+    ids = [w["id"] for w in a.nur_ids(a.wetten_sammeln([tmp_path]), ["w-3", "w-1"])]
+    assert ids == ["w-1", "w-3"]
+
+
+def test_main_pruefung_bis_bearbeitet_nur_faellige(tmp_path, monkeypatch):
+    _wette_datei(tmp_path, "w-1", "2026-11-20")
+    _wette_datei(tmp_path, "w-2", "2027-01-20")
+    gesehen = []
+    monkeypatch.setattr(a, "pruefen", lambda s, w, sp: gesehen.append(w["id"]) or {
+        "id": w["id"], "quelle": w["quelle"], "status": "kein_archiv"})
+    tab = tmp_path / "t.csv"
+    assert a.main([str(tmp_path), "--tabelle", str(tab), "--pruefung-bis", "2026-12-10"]) == 0
+    assert gesehen == ["w-1"]
+
+
+def _stempel(tage_her=0):
+    """Wayback-Stempel (UTC) von jetzt bzw. vor so vielen Tagen."""
+    return (datetime.now(timezone.utc) - timedelta(days=tage_her)).strftime("%Y%m%d%H%M%S")
+
+
+def test_beleg_sichern_schreibt_zeile_mit_archiv(tmp_path, monkeypatch):
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    neu = f"https://web.archive.org/web/{_stempel()}/https://example.org/beleg"
+    s = _Sitzung(speichern_ziel=neu)
+    tab = tmp_path / "belege.csv"
+    z = a.beleg_sichern(s, "hamm-2026-013", "https://example.org/beleg", tab)
+    assert (z["status"], z["archiv"]) == ("gesichert", neu)
+    zeilen = list(a.csv.DictReader(tab.open(encoding="utf-8")))
+    assert [(r["id"], r["url"], r["archiv"]) for r in zeilen] == [("hamm-2026-013", "https://example.org/beleg", neu)]
+
+
+def test_beleg_sichern_nutzt_kopie_vom_fundtag_ohne_neu_anzustossen(tmp_path):
+    s = _Sitzung(cdx=[["timestamp", "original"], [_stempel(), "https://example.org/beleg"]])
+    z = a.beleg_sichern(s, "w-1", "https://example.org/beleg", tmp_path / "b.csv")
+    assert (z["status"], s.gespeichert) == ("vorhanden", False)
+
+
+def test_beleg_sichern_fehlschlag_wird_vermerkt(tmp_path, monkeypatch):
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    z = a.beleg_sichern(_Sitzung(), "w-1", "https://example.org/beleg", tmp_path / "b.csv")
+    assert (z["status"], z["archiv"]) == ("speichern_fehlgeschlagen", "")
+
+
+# --- GU-BA 22.11.2026: als Beleg zählt nur eine Kopie vom Fundtag (bremen-030 bekam eine Liste von 2023) ---
+
+BELEG = "https://example.org/liste"
+
+
+def test_beleg_alte_kopie_wird_neu_gesichert(tmp_path, monkeypatch):
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    neu = f"https://web.archive.org/web/{_stempel()}/{BELEG}"
+    s = _Sitzung(cdx=[["timestamp", "original"], ["20231212162203", BELEG]], speichern_ziel=neu)
+    z = a.beleg_sichern(s, "w-1", BELEG, tmp_path / "b.csv")
+    assert (z["status"], z["archiv"], s.gespeichert) == ("gesichert", neu, True)
+
+
+def test_beleg_kopie_von_vor_zwei_tagen_ist_schon_zu_alt(tmp_path, monkeypatch):
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    alt = _stempel(tage_her=2)
+    s = _Sitzung(cdx=[["timestamp", "original"], [alt, BELEG]])
+    z = a.beleg_sichern(s, "w-1", BELEG, tmp_path / "b.csv")
+    assert (z["status"], s.gespeichert) == ("vorhanden_veraltet", True)
+    assert z["archiv"] == f"https://web.archive.org/web/{alt}/{BELEG}"
+
+
+def test_beleg_speichern_liefert_alte_kopie_gilt_nicht_als_gesichert(tmp_path, monkeypatch):
+    # Save Page Now leitet mitunter auf einen älteren Abzug um, statt einen neuen zu machen.
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    alt = f"https://web.archive.org/web/20231212162203/{BELEG}"
+    z = a.beleg_sichern(_Sitzung(speichern_ziel=alt), "w-1", BELEG, tmp_path / "b.csv")
+    assert (z["status"], z["archiv"]) == ("vorhanden_veraltet", alt)
+
+
+def test_beleg_speichern_bricht_ab_alte_kopie_bleibt_als_veraltet_sichtbar(tmp_path, monkeypatch):
+    class Abbruch(_Sitzung):
+        def get(self, url, **kw):
+            if "/save/" in url:
+                raise a.requests.Timeout
+            return super().get(url, **kw)
+
+    s = Abbruch(cdx=[["timestamp", "original"], ["20231212162203", BELEG]])
+    z = a.beleg_sichern(s, "w-1", BELEG, tmp_path / "b.csv")
+    assert (z["status"], z["archiv"]) == ("fehler Timeout", f"https://web.archive.org/web/20231212162203/{BELEG}")
+
+
+def test_vom_fundtag_rechnet_utc_stempel_in_den_ortstag_um():
+    lokal = datetime(2026, 11, 22, 0, 30).astimezone()
+    stempel = lokal.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S")
+    assert a.vom_fundtag(f"https://web.archive.org/web/{stempel}/{BELEG}", lokal.date())
+    assert a.vom_fundtag(f"https://web.archive.org/web/{stempel}id_/{BELEG}", lokal.date())
+
+
+def test_vom_fundtag_ohne_vollen_stempel_gilt_nicht():
+    tag = datetime(2026, 11, 22).date()
+    for archiv in ("", f"https://web.archive.org/web/2026/{BELEG}", f"https://web.archive.org/web/20261399000000/{BELEG}"):
+        assert not a.vom_fundtag(archiv, tag)
+
+
+def test_main_beleg_mit_nur_alter_kopie_meldet_exit_1(tmp_path, monkeypatch):
+    monkeypatch.setattr(a, "PAUSE_SPEICHERN", 0)
+    s = _Sitzung(cdx=[["timestamp", "original"], ["20231212162203", BELEG]])
+    s.headers = {}
+    monkeypatch.setattr(a.requests, "Session", lambda: s)
+    assert a.main([str(tmp_path), "--beleg", "w-1", BELEG, "--beleg-tabelle", str(tmp_path / "b.csv")]) == 1

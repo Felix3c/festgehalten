@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Rotterdam book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-19."
   - am: 2026-10-19
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261019025213/https://www.rotterdam.nl/de-stad-laat-zien-dat-een-hofplein-operatie-kan (saved and checked by the keeper on 2026-10-19; after unpacking it is byte-identical with the live page fetched on 2026-10-19 and contains the quote word for word). The keeper keeps a local copy of the source (not published), SHA-256 b79d5cbed49a054a09afa39b96d239912012594a14a6981558a1b6d91a921d6b."
+  - am: 2026-11-15
+    text: "Since the Sunday link check of 2026-11-15 the source address answers HTTP 404 (still reachable on 2026-11-08). The Wayback Machine copy from 2026-10-19 named in the archive note above stays the reference; it was not fetched again today."
 ---
 
 ## Context

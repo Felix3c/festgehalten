@@ -1,0 +1,17 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: koeln-2025-003
+    name: "Henriette Reker"
+    amt: "Oberbürgermeisterin"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Liste nennt „22. Oktober 2015 – 31. Oktober 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Liste_der_Oberb%C3%BCrgermeister_von_K%C3%B6ln"
+  - id: koeln-2025-005
+    name: "Torsten Burmester"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+  - id: koeln-2026-085
+    name: "Torsten Burmester"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16

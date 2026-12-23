@@ -23,6 +23,8 @@ beleg_ausgang: null
 vermerke:
   - am: 2026-10-15
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle am 15.10.2026 abgerufen, Zitat live wörtlich (Tippfehler „Arbeitspätze“ steht so in der Quelle). Archiv https://web.archive.org/web/20261015211539/https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/picknickinsel-schafft-neues-angebot-in-der-zentralbibliothek, beide Zitatteile in der Kopie wörtlich geprüft. Lokale Kopie recherche/belege/2026-10-15-duesseldorf-zentralbibliothek-arbeitsplaetze.html, SHA-256 a14bf9c0816bb4909e1e7ed11ac5f599505a66bb5c06aa81864c33b4cdcde53f."
+  - am: 2026-11-21
+    text: "Prüftag 21.11.2026 (Claude für den Halter, Dauerlauf): nicht aufgelöst. Die Ursprungsmeldung ist unverändert (am 21.11.2026 über holen.py gelesen). Die Stadtbüchereien haben am 10.11.2026 nachgemeldet („Picknickinsel und neue Arbeitsplätze in der Zentralbibliothek im KAP1“, https://www.duesseldorf.de/stadtbuechereien/news/newsdetailseite/newsdetail/picknickinsel-und-neue-arbeitsplaetze-in-der-zentralbibliothek-im-kap1): „Auf der ruhigen Arbeitsetage entstehen abgeschirmte Einzelplätze mit Sichtschutz, Strom und USB-C.“ „Entstehen“ heißt im Aufbau, nicht nutzbar; eine Meldung, dass die Plätze zur Verfügung stehen, wurde nicht gefunden. Offen; Nachblick bis Sa 28.11.2026. Lokale Kopien (nicht veröffentlicht), SHA-256 ee740d6cfb7fe361d997e06539c2d4b787482abc50d64067ae2c13bc3ffe9ff8 (Ursprung) und 72e7e84f0c592962792a6051203a986e704223eb3a273f9d504bcd2bf9b81fc8 (Nachmeldung)."
 ---
 
 ## Kontext

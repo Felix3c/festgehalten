@@ -23,6 +23,8 @@ beleg_ausgang: null
 vermerke:
   - am: 2026-10-30
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Aufgabe GK-Q3c, Mitschrift zu gatekeeper-2026-009). Die Mitschrift steht nicht unter der alten Adresse (cdn-dynmedia-1…/TranscriptFY27Q1.docx, 404), sondern hinter Microsofts Kurzlink aka.ms/transcriptfy27q1 auf der Konferenzseite microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1. Quelle am 30.10.2026 abgerufen, Zitat wörtlich. Lokale Kopie: recherche/belege/2026-10-30-microsoft-fy27-q1-transcript.docx, SHA-256 f7d9327dcba092cedc8a59dbc038565da34daeff2faa4ad4e7204b73890144ac."
+  - am: 2026-11-08
+    text: "Die Adresse unter quelle antwortet seit der Sonntags-Probe 08.11.2026 mit HTTP 404 (01.11. noch erreichbar). Im Webarchiv gibt es keine Kopie dieser Adresse (Abfrage 08.11.2026). Der Kurzlink aka.ms/transcriptfy27q1 ist für den Prüfer per robots.txt gesperrt und wurde nicht geprüft. Ob die Mitschrift unter einer anderen Microsoft-Adresse liegt, ist ungeklärt."
 ---
 
 ## Kontext

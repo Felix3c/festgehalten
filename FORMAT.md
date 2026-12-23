@@ -86,6 +86,20 @@ z. B. `0.10` = ±10 % für die Nebenfrage „innerhalb Korridor"), `verfall_am` 
 ab dem eine unaufgelöste Wette als verfallen gilt; Standard: `pruefung_am` + 2 Jahre),
 `ersetzt_durch` (id), `tags`, `herkunft` (`zitiert` | `hinterlegt`, Standard `zitiert`; siehe §8.4).
 
+`person` (seit 16.11.2026, Beschluss Hüter): `{name, amt}` der Amtsperson (Bürgermeister u. ä.), die
+**selbst spricht oder wörtlich zitiert wird**. Nur Aussagen im Amt. Wird die Person bloß erwähnt (z. B.
+„Stadt X“ oder ein Gremium mit ihr), bleibt das Feld weg. Der Generator baut daraus je Person eine Seite
+(`person/<name>.html`: Zusagen, gehalten = Ja/Nein mit Beleg auf Ja, gebrochen = auf Nein, offen,
+sonstige) und verweist von der Buchseite darauf. Bei einem Amtswechsel bleibt die Seite, sie hängt am
+Namen, nicht am Amt. Kein Urteil über die Person, nur Zählung ihrer eigenen Worte.
+Ist die Person nicht mehr im Amt, kommen `amt_bis` (Datum, letzter Amtstag) und `amt_bis_beleg` (Link)
+dazu (seit 20.11.2026, Frage 750); die Seite zeigt dann „Oberbürgermeisterin (bis 31.10.2025)“ mit dem
+Beleg. Ohne Beleg kein `amt_bis`; der Prüfer lehnt eins ohne das andere ab.
+Alte Wetten, deren Kopf nach §1.3.3 eingefroren ist, bekommen das Feld **nicht** nachträglich. Sie werden
+über die Datei `PERSONEN.yaml` im Buch-Ordner zugeordnet (`zuordnungen:` Liste von `{id, name, amt,
+zugeordnet_am}`); die Zuordnung ist selbst datiert und im Git nachlesbar. Eine Wette steht entweder im
+Kopf oder in der Datei, nie in beiden.
+
 ### 1.2 Prognosen
 
 Jede Prognose hat `von`, `wert`, `hinterlegt_am`, `art`.
@@ -118,6 +132,12 @@ Jede Prognose hat `von`, `wert`, `hinterlegt_am`, `art`.
    Beides anlegen ist erlaubt (zwei Wetten, zwei ids).
 5. **Zurückgezogene Aussagen bleiben.** Sagt die Institution später etwas anderes, ist
    das eine neue Wette, keine Korrektur. Beide werden aufgelöst.
+6. **Nichts wird still gelöscht** (seit 20.11.2026, Beschluss Felix Frage 761). Ziehen wir eine
+   Wette selbst zurück (Quelle trägt sie nicht, Fehler beim Anlegen), bleibt die Datei stehen und
+   bekommt im Kopf `zurueckgezogen: {am: Datum, grund: Text}`. Das ist neben §1.3.3 das einzige Feld,
+   das nach dem Commit noch dazukommen darf. Die Seite zeigt „von uns zurückgezogen am …, weil …“;
+   die Wette wird nicht aufgelöst (`ausgang: null`) und nicht gewertet. Der pre-commit-Hook
+   (`werkzeuge/loeschsperre.py --staged`) lehnt Commits ab, die eine Wettdatei entfernen.
 
 ## 2. Auflösung
 
@@ -134,6 +154,12 @@ Jede Prognose hat `von`, `wert`, `hinterlegt_am`, `art`.
    Quelle. Der Ausgang bleibt, wie belegt. Bei zwei gleichwertigen, widersprechenden
    Belegen: `ausgang: strittig`, zählt wie verfallen.
 5. **Nicht vor `pruefung_am`.** Auch wenn das Ergebnis früher bekannt ist.
+6. **Baustellen-Wetten: amtliche Liste am Stichtag** (seit 20.11.2026, Beschluss Felix
+   Frage 748). Fragt eine Wette, ob eine Baustelle zu einem Datum fertig ist, wird am
+   Stichtag einmal die amtliche Baustellen- bzw. Verkehrsmeldungsliste der Institution
+   archiviert (Webarchiv + lokale Kopie mit SHA-256). Sie zählt als Beleg: Steht die
+   Baustelle dort noch drin, ist der Ausgang `0` (Nein). Fehlt sie, gilt die übrige
+   Beleglage.
 
 ## 3. Bewertung
 

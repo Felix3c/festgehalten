@@ -17,14 +17,18 @@ prognosen:
     wert: 0.80
     hinterlegt_am: 2026-10-28
     art: geschaetzt
-ausgang: null
-aufgeloest_am: null
-beleg_ausgang: null
+ausgang: 1
+aufgeloest_am: 2026-11-22
+beleg_ausgang: https://www.gelsenkirchen.de/de/_meta/buergerservice/1680-baugenehmigung-im-vereinfachten-verfahren-beantragen
 vermerke:
   - am: 2026-10-28
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard reihum, Gelsenkirchen zweiter Durchgang, Pressemeldungen 02.–26.10.2026 aus der Liste der Stadt gesichtet (Seiten 1–5), die zehn mit Quelle „Stadt Gelsenkirchen“ und Termin im Volltext gelesen); Quelle am 28.10.2026 zweimal abgerufen, Zitat beide Male wörtlich."
   - am: 2026-10-28
     text: "Archiv: keine Kopie im Internet Archive (gelsenkirchen.de sperrt das Archiv, siehe gelsenkirchen-2026-015, und Sichern ist derzeit nicht freigegeben). Lokale Kopien vom 28.10.2026: recherche/belege/2026-10-28-gelsenkirchen-artikel-73290.html, SHA-256 4443028c812a87a392718534b9d65f7e5bb2e7280846b297916161cb7da3c7c2; Bürgerservice-Seite Baugenehmigung (www.gelsenkirchen.de/baugenehmigung, leitet weiter auf /de/_meta/buergerservice/1613) mit dem Hinweis „Ab dem 01.11.2026 werden Anträge nur noch digital entgegen genommen.“, recherche/belege/2026-10-28-gelsenkirchen-baugenehmigung-1613.html, SHA-256 a7f59dc5c3faaf96fc7de5a0aaf112f6a01308c9210d56a5029d609261a2ce7e."
+  - am: 2026-11-02
+    text: "Prüftag 02.11.2026 (Dauerlauf): nicht aufgelöst, offen. Pressemeldung und Bürgerservice-Seite Baugenehmigung am 02.11.2026 neu abgerufen; beide nennen weiter nur vorab »Ab dem 1. November«, die Seite: »Ab dem 1. November 2026 werden Anträge nur noch digital im Serviceportal entgegen genommen.« Das ist Ankündigung, kein Beleg für den Vollzug; gesucht wird eine Meldung der Stadt oder eine Seite ohne Papierweg nach dem Stichtag. Die Pressemeldung kündigt weitere Informationen zum digitalen Service an."
+  - am: 2026-11-22
+    text: "Aufgelöst durch Claude für den Halter (Dauerlauf, Guard reihum, Gelsenkirchen zehnter Durchgang). Ja: www.gelsenkirchen.de/baugenehmigung leitet am 22.11.2026 auf die Bürgerservice-Seite 1680 „Baugenehmigung im vereinfachten Verfahren beantragen“, dort wörtlich: „Hinweis: Die Antragstellung ist für Gelsenkirchen seit dem 1.11.2026 nur noch elektronisch über das Bauportal.NRW möglich.“ Damit nennt die Stadt die digitale Einreichung nach dem Stichtag als geltend, wie in der Übersetzung verlangt. Die Seite nennt keinen Papierweg. Die Pressemeldung vom 23.10. trägt am 22.11. keinen Hinweis auf eine Verschiebung, die am 22.11. gelesenen Meldungslisten auch nicht. Grenze des Belegs: Gelesen ist die Seite zum vereinfachten Verfahren, dem Regelfall laut Stadt, nicht die zum Verfahren für große Sonderbauten. Die am 02.11. benutzte Seite 1613 antwortet jetzt mit HTTP 404. Lokale Kopie: recherche/belege/2026-11-22-gelsenkirchen-baugenehmigung-1680.html, SHA-256 adcb435a855768e54f5b851895614340428656ffb1f2087f917f604a152c45cb."
 ---
 
 ## Kontext

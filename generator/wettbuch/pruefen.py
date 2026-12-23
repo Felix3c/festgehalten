@@ -114,6 +114,62 @@ def _vermerke_pruefen(d: str, vermerke) -> list[Fehler]:
     return f
 
 
+def _person_pruefen(d: str, feld: str, p) -> list[Fehler]:
+    """GB1 (16.11.2026): Amtsperson als {name, amt}, beides nicht leerer Text."""
+    if not isinstance(p, dict):
+        return [Fehler(d, feld, "muss ein Mapping mit name und amt sein")]
+    f = [Fehler(d, f"{feld}.{k}", "muss nicht leerer Text sein")
+         for k in ("name", "amt") if not (isinstance(p.get(k), str) and p[k].strip())]
+    # GU-BM (Felix 750, 20.11.2026): Amtsende nur mit Datum und Beleg, sonst wirkt die Person amtierend.
+    if "amt_bis" in p or "amt_bis_beleg" in p:
+        if not _ist_datum(p.get("amt_bis")):
+            f.append(Fehler(d, f"{feld}.amt_bis", "muss ein Datum YYYY-MM-DD sein"))
+        beleg = p.get("amt_bis_beleg")
+        if not (isinstance(beleg, str) and beleg.startswith(("https://", "http://"))):
+            f.append(Fehler(d, f"{feld}.amt_bis_beleg", "muss ein Link (https://…) zum Beleg des Amtsendes sein"))
+    return f
+
+
+def _zuordnungen_pruefen(buch: dict) -> list[Fehler]:
+    d = "PERSONEN.yaml"
+    f: list[Fehler] = []
+    nach_id = {str(w.get("id")): w for w in buch["wetten"]}
+    gesehen: set[str] = set()
+    for i, z in enumerate(buch.get("zuordnungen") or []):
+        zf = f"zuordnungen[{i}]"
+        if not isinstance(z, dict):
+            f.append(Fehler(d, zf, "muss ein Mapping mit id, name, amt, zugeordnet_am sein"))
+            continue
+        wid = str(z.get("id"))
+        if wid not in nach_id:
+            f.append(Fehler(d, f"{zf}.id", f"keine Wette {wid} in diesem Buch"))
+        elif "person" in nach_id[wid]:
+            f.append(Fehler(d, f"{zf}.id", f"{wid} trägt person schon im Kopf, nicht zusätzlich hier"))
+        if wid in gesehen:
+            f.append(Fehler(d, f"{zf}.id", f"{wid} doppelt zugeordnet"))
+        gesehen.add(wid)
+        f.extend(_person_pruefen(d, zf, z))
+        if not _ist_datum(z.get("zugeordnet_am")):
+            f.append(Fehler(d, f"{zf}.zugeordnet_am", "muss ein Datum YYYY-MM-DD sein"))
+    return f
+
+
+def _zurueckgezogen_pruefen(d: str, w: dict) -> list[Fehler]:
+    """GU-RZ (Felix 761, 20.11.2026): statt stillem Löschen bleibt die Wette mit `zurueckgezogen: {am, grund}`
+    stehen. Sie wird nicht aufgelöst, also kein Ausgang daneben."""
+    z = w["zurueckgezogen"]
+    if not isinstance(z, dict):
+        return [Fehler(d, "zurueckgezogen", "muss ein Mapping mit am und grund sein")]
+    f: list[Fehler] = []
+    if not _ist_datum(z.get("am")):
+        f.append(Fehler(d, "zurueckgezogen.am", "muss ein Datum YYYY-MM-DD sein"))
+    if not (isinstance(z.get("grund"), str) and z["grund"].strip()):
+        f.append(Fehler(d, "zurueckgezogen.grund", "muss nicht leerer Text sein (warum zurückgezogen)"))
+    if w["ausgang"] is not None:
+        f.append(Fehler(d, "zurueckgezogen", "zurückgezogene Wette hat keinen Ausgang (ausgang: null)"))
+    return f
+
+
 def _wette_pruefen(w: dict) -> list[Fehler]:
     d = w.get("_datei", "?")
     fehlend = [feld for feld in PFLICHT if feld not in w]
@@ -146,6 +202,10 @@ def _wette_pruefen(w: dict) -> list[Fehler]:
             and w["aufgeloest_am"] < w["pruefung_am"]):
         f.append(Fehler(d, "aufgeloest_am", "liegt vor pruefung_am (FORMAT.md §2.5)"))
     f.extend(_vermerke_pruefen(d, w["vermerke"]))
+    if "person" in w:
+        f.extend(_person_pruefen(d, "person", w["person"]))
+    if "zurueckgezogen" in w:
+        f.extend(_zurueckgezogen_pruefen(d, w))
     return f
 
 
@@ -224,4 +284,5 @@ def buch_pruefen(buch: dict) -> list[Fehler]:
             fehler.append(Fehler(w.get("_datei", "?"), "id", f"doppelt, auch in {gesehen[wid]}"))
         else:
             gesehen[wid] = w.get("_datei", "?")
+    fehler.extend(_zuordnungen_pruefen(buch))
     return fehler

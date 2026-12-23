@@ -1,0 +1,15 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: bonn-2025-018
+    name: "Katja Dörner"
+    amt: "Oberbürgermeisterin"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Déus „trat das Amt am 1. November 2025 an“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Guido_D%C3%A9us"
+  - id: bonn-2025-029
+    name: "Katja Dörner"
+    amt: "Oberbürgermeisterin"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Déus „trat das Amt am 1. November 2025 an“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Guido_D%C3%A9us"

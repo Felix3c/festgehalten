@@ -18,6 +18,9 @@ def _status(w: dict) -> str:
     # aufgelöst und nicht gewertet, auch wenn er vor dem Ersetzen schon einen Ausgang hatte.
     if w.get("ersetzt_durch"):
         return "ersetzt"
+    # GU-RZ (20.11.2026): von uns zurückgezogen, bleibt sichtbar, wird nicht gewertet.
+    if w.get("zurueckgezogen"):
+        return "zurueckgezogen"
     a = w.get("ausgang")
     if a is None:
         return "offen"
@@ -54,7 +57,7 @@ def zuletzt_gesucht(w: dict):
 
     Eine offene Wette mit Vermerken ist eine, bei der der Halter schon nach dem Beleg
     gesucht hat. Das Datum kommt aus der Datei, nicht von "heute" (FORMAT.md §5.5)."""
-    if w.get("ausgang") is not None or w.get("ersetzt_durch"):
+    if w.get("ausgang") is not None or w.get("ersetzt_durch") or w.get("zurueckgezogen"):
         return None
     daten = [v.get("am") for v in (w.get("vermerke") or []) if v.get("am")]
     return max(daten) if daten else None

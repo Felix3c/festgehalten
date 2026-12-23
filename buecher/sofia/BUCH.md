@@ -57,6 +57,19 @@ this and stays as entered. Left out: a sports tournament (event), a report on ab
 figures), targets for 2030, and about 200 more vehicles ordered in 2027, which repeats bet
 sofia-2026-004. No Wayback Machine copy yet; each bet names the checksum of the local copy.
 
+Fourth scan, 1 November 2026: the keeper read the 11 news items added since 28 October 2026 (28 to
+31 October). Two of them gave five bets. An interview of deputy mayor Иван Николов (31 October) gave
+sofia-2026-021 to -023: 25 articulated buses on lines 204 and 280 by the end of 2026, 13 tourist
+buses for Vitosha by the end of 2026, and a preliminary General Plan for traffic in the middle of
+2027. The Mayor's address to business people (30 October) gave sofia-2026-024 and -025: the Lyulin
+metro extension begun by the end of 2026, and the six Slatina stations at the start of 2028. Bet
+sofia-2026-024 names an earlier date for the work in sofia-2026-006; both stay. Left out: the
+station due in 2027 and the Green Ring, which repeat earlier bets; a hoped-for tender for the metro
+to Студентски град (“се надяваме”, we hope, with no firm date); a bank ranking for a loan, events,
+greetings and an annual cleaning figure. “В средата на 2027 г.” (in the middle of 2027) is read in
+favour of the City as by 31 July. No Wayback Machine copy yet; each bet names the checksum of the
+local copy.
+
 Reading the dates: a fixed day counts to that day; a month to its last day (“до февруари 2027
 г.”, by February 2027, is read in favour of the City as by 28 February); “до януари 2027 г.” (by
 January 2027) as by 31 January; “в началото на 2027 г.” (at the beginning of 2027) to the end of

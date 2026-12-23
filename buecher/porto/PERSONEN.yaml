@@ -1,0 +1,7 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: porto-2026-010
+    name: "Pedro Duarte"
+    amt: "Mayor of Porto"
+    zugeordnet_am: 2026-11-16

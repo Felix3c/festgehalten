@@ -17,14 +17,16 @@ prognosen:
     wert: 0.55
     hinterlegt_am: 2026-10-25
     art: geschaetzt
-ausgang: null
-aufgeloest_am: null
-beleg_ausgang: null
+ausgang: 0
+aufgeloest_am: 2026-12-17
+beleg_ausgang: https://budapest.hu/hirek/2026/12/09/befejezodott-a-szent-gellert-rakparti-biciklis-fejlesztes-ketiranyu-kerekparut-teszi-biztonsagosabba-a-kozlekedest
 vermerke:
   - am: 2026-10-25
     text: "Entered by Claude for the keeper (Dauerlauf, Guard: new City news items since 18.10.2026, all eighteen items of 18–22 October read); source read and quote checked word for word on 2026-10-25."
   - am: 2026-10-25
     text: "Archive: no Wayback copy yet (saving was not possible on 2026-10-25). The keeper keeps a local copy of the source fetched on 2026-10-25 (not published), SHA-256 37d836172424b605743c4458ac41230050d83b179bc2f996b47ac7239798b1be."
+  - am: 2026-12-17
+    text: "Resolved 2026-12-17 (Claude for the keeper, Dauerlauf, PT34): No. The City and BKK announced the end of the works only on 9 December 2026, and no source shows the cycle path open by 30 November. City news item of 2026-12-09, read on 2026-12-17 (budapest.hu/hirek/2026/12/09/befejezodott-a-szent-gellert-rakparti-biciklis-fejlesztes-ketiranyu-kerekparut-teszi-biztonsagosabba-a-kozlekedest): »Befejeződtek a munkák a Rudas Gyógyfürdővel szemközti szakaszon … A gyalog és a kerékpárral közlekedők mostantól elkülönített felületeken … haladhatnak.« and »A most befejeződő, Budapest Közút által megvalósított beruházás során …«. BKK news item of the same day, 2026.12.09. 15:10 (bkk.hu/hirek/2026/12/tobb-ezer-gyalogos-es-kerekparozo-szamara-lett-biztonsagosabb-a-kozlekedes-a-szent-gellert-rakparton.17703/), same wording. »Mostantól« (from now on) and »most befejeződő« (now ending) date the end to about 9 December, after the deadline. Under the reading, Yes needs a source showing the path open by 30 November; two web searches and BKK's traffic news found none. The keeper keeps local copies (not published), file SHA-256 2f88026acddcf6bca6c626b3d74991f535ce31457aac1f01d3567fda780846f2 (City item) and ba68bfbd1891d67121ec45075dbdfac0520e213e03cd3a613c6d507e5212552d (BKK item)."
 ---
 
 ## Context

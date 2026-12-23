@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Zaragoza book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-23."
   - am: 2026-10-23
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261023032642/https://www.zaragoza.es/sede/servicio/noticia/360947 (saved and checked by the keeper on 2026-10-23; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-23 (not published), SHA-256 47bd82d18838210e5c2644cc34acc5f248ffd59ce6aa60f754756904754526d6."
+  - am: 2026-11-11
+    text: "New City item of 2026-11-09 (https://www.zaragoza.es/sede/servicio/noticia/365787, local copy SHA-256 c20874e11c00e7e4fb0dc79b25f188fe452100dc2c6c6c6e42e10d9778e8d4bc): building finished, only finishing work left, aim now “puesta en servicio en enero de 2027”, furnishing to continue through spring. Not a resolution; the forecasts stay as entered."
 ---
 
 ## Context

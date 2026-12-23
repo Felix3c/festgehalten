@@ -1,0 +1,15 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: palermo-2026-002
+    name: "Roberto Lagalla"
+    amt: "Mayor of Palermo"
+    zugeordnet_am: 2026-11-16
+  - id: palermo-2026-008
+    name: "Roberto Lagalla"
+    amt: "Mayor of Palermo"
+    zugeordnet_am: 2026-11-16
+  - id: palermo-2026-009
+    name: "Roberto Lagalla"
+    amt: "Mayor of Palermo"
+    zugeordnet_am: 2026-11-16

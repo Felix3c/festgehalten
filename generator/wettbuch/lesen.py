@@ -56,7 +56,31 @@ def buch_lesen(ordner: Path) -> dict:
             continue
         wetten.append(wette_lesen(pfad))
     wetten.sort(key=lambda w: str(w.get("id", "")))
-    return {"meta": meta, "wetten": wetten, "ordner": ordner}
+    zuordnungen = personen_datei_lesen(ordner)
+    nach_id = {str(w.get("id")): w for w in wetten}
+    for z in zuordnungen:
+        if isinstance(z, dict) and str(z.get("id")) in nach_id:
+            nach_id[str(z.get("id"))].setdefault(
+                "_person", {k: z[k] for k in ("name", "amt", "amt_bis", "amt_bis_beleg") if k in z})
+    return {"meta": meta, "wetten": wetten, "ordner": ordner, "zuordnungen": zuordnungen}
+
+
+PERSONEN_DATEI = "PERSONEN.yaml"
+
+
+def personen_datei_lesen(ordner: Path) -> list:
+    """Optionale Zuordnung Wette → Amtsperson für Wetten, deren Kopf eingefroren ist (GB1, 16.11.2026).
+    Form: `zuordnungen:` Liste von {id, name, amt, zugeordnet_am}. Fehlt die Datei: leere Liste."""
+    pfad = ordner / PERSONEN_DATEI
+    if not pfad.exists():
+        return []
+    try:
+        roh = yaml.safe_load(pfad.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        raise LeseFehler(PERSONEN_DATEI, f"YAML ungültig: {e}") from e
+    if not isinstance(roh, dict) or not isinstance(roh.get("zuordnungen", []), list):
+        raise LeseFehler(PERSONEN_DATEI, "erwartet `zuordnungen:` als Liste")
+    return roh.get("zuordnungen") or []
 
 
 def zusatzseite_lesen(pfad: Path) -> dict:

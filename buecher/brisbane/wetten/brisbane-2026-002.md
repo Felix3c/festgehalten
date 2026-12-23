@@ -17,14 +17,16 @@ prognosen:
     wert: 0.55
     hinterlegt_am: 2026-10-27
     art: geschaetzt
-ausgang: null
-aufgeloest_am: null
-beleg_ausgang: null
+ausgang: 1
+aufgeloest_am: 2026-12-21
+beleg_ausgang: https://www.brisbane.qld.gov.au/about-council/news-and-community-updates/community-service-announcements/december-2026/bulimba-ferry-terminal-to-reopen
 vermerke:
   - am: 2026-10-27
     text: "Entered by Claude for the keeper (Dauerlauf, task Brisbane book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-25 and again on 2026-10-27."
   - am: 2026-10-27
     text: "Archive: no Wayback copy with this wording yet; saving was not possible on 2026-10-27. The keeper keeps a local copy of the live page fetched on 2026-10-27 (not published), SHA-256 of its text (main content, markup removed, spaces collapsed) 094ebc05a625517cbcc95a7e5f003b437ce628794d4b23a978bc11f500912249."
+  - am: 2026-12-21
+    text: "Resolved as Yes (1) (Dauerlauf, Guard check day 2026-12-21, fetched via holen.py with robots check). Evidence: Council community service announcement dated 11 Dec 2026 04:35PM: »Bulimba ferry terminal will reopen on Monday 14 December 2026, with ferry services resuming following a temporary closure for essential maintenance works.« and »From Monday 14 December: F21 Cross River services will resume between Bulimba and Teneriffe ferry terminals« (SHA-256 c874dc5e953afc25d5ed038fc1c2180e7d3ec507f4ae87ac743a883946bf53aa). The source page, fetched the same day, now has the timeline line »14 December 2026: Bulimba ferry terminal re-opens and ferry services resume.« and says »The full closure has allowed us to complete the works safely.« (SHA-256 35f73b236ce417ba00a10780196a7dd34908efce0a7d46fe9cb8fb4c51bcadd9). Limits: both are Council statements made before or without a dated report of the first ferry actually calling at Bulimba; no independent source (Translink notice, press, dated photo) was checked. 14 December is before the 20 December cut-off. Local copies: wettbuch-notizen/ausland-belege/pruef-2026-12-21/."
 ---
 
 ## Context

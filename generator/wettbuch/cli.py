@@ -249,6 +249,9 @@ def _alle(buecher_ordner: Path, ausgabe: Path, nur_pruefen: bool, repo: str | No
 
 def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
+    if any(a in ("-h", "--help", "--hilfe") for a in argv):
+        print(HILFE)
+        return 0
     nur_pruefen = "--pruefen" in argv
     argv = [a for a in argv if a != "--pruefen"]
 
@@ -285,12 +288,20 @@ def main(argv: list[str] | None = None) -> int:
         seiten_ordner = Path(argv[i + 1]) if i + 1 < len(argv) else None
         del argv[i:i + 2]
 
+    stadt = None
+    if argv and argv[0] == "neu" and "--stadt" in argv:
+        i = argv.index("--stadt")
+        stadt = argv[i + 1] if i + 1 < len(argv) else None
+        del argv[i:i + 2]
+
+    # Übrig gebliebene Schalter nie als Ordnernamen nehmen (01.11.2026: Ordner "--help").
+    unbekannt = [a for a in argv if a.startswith("-")]
+    if unbekannt:
+        print(f"Unbekannter Schalter: {', '.join(unbekannt)}", file=sys.stderr)
+        print(HILFE, file=sys.stderr)
+        return 2
+
     if argv and argv[0] == "neu":
-        stadt = None
-        if "--stadt" in argv:
-            i = argv.index("--stadt")
-            stadt = argv[i + 1] if i + 1 < len(argv) else None
-            del argv[i:i + 2]
         if len(argv) != 2:
             print(HILFE, file=sys.stderr)
             return 2

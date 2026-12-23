@@ -1,0 +1,7 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: hamm-2026-015
+    name: "Marc Herter"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16

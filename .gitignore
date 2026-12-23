@@ -14,3 +14,7 @@ recherche/koeln-wartezeit/messwerte-laptop.csv
 recherche/belege/2026-10-04-dortmund-fabido-drei-neue-kitas-2025-07-07.html
 recherche/belege/2026-10-04-essen-grundschule-moltkestrasse-projektseite.html
 recherche/belege/2026-10-04-stadt-koeln-kulturtermine-september-2026.html
+
+# Ab 20.11.2026 (Frage 766): keine neuen Kopien fremder Seiten im Repo. Bereits oeffentliche stehen in
+# recherche/belege-oeffentlich.txt und bleiben getrackt; neue bleiben lokal, Wette nennt Link + SHA-256.
+recherche/belege/

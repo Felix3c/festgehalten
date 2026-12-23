@@ -1,0 +1,33 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: dortmund-2025-003
+    name: "Thomas Westphal"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Kalouti „seit dem 1. November 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Alexander_Kalouti"
+  - id: dortmund-2025-004
+    name: "Thomas Westphal"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Kalouti „seit dem 1. November 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Alexander_Kalouti"
+  - id: dortmund-2025-009
+    name: "Thomas Westphal"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Kalouti „seit dem 1. November 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Alexander_Kalouti"
+  - id: dortmund-2025-010
+    name: "Thomas Westphal"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Kalouti „seit dem 1. November 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Alexander_Kalouti"
+  - id: dortmund-2025-011
+    name: "Thomas Westphal"
+    amt: "Oberbürgermeister"
+    zugeordnet_am: 2026-11-16
+    amt_bis: 2025-10-31  # GU-BM 20.11.2026: Nachfolger Kalouti „seit dem 1. November 2025“
+    amt_bis_beleg: "https://de.wikipedia.org/wiki/Alexander_Kalouti"

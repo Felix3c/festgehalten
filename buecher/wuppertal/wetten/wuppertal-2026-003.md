@@ -27,6 +27,8 @@ vermerke:
     text: "Archiv: Save Page Now am 04.10.2026 abgewiesen (HTTP 520). Lokale Kopie der Quelle: recherche/belege/2026-10-04-wuppertal-verzoegerung-fischertal.html, SHA-256 0d27e14d39aaed093f1d74e405ca132dd991ce4566929a28ad6e3022b3c52a35."
   - am: 2026-10-23
     text: "Vorprüfung (Dauerlauf, 23.10.2026 ~02:25): Quelle live mit HTTP 403 (Cloudflare) abgewiesen, Inhalt nicht prüfbar. Wayback hat für die Oktober-Meldungen der Stadt nur zwei Kopien, keine zur Brücke Fischertal. Websuche ohne Freigabe- oder Verzögerungsmeldung. Ungeklärt, nicht aufgelöst; Entscheidung am Prüftag 01.11."
+  - am: 2026-11-26
+    text: "Vermerk, keine Auflösung (Dauerlauf, PT-NIE 26.11.2026). Quelle wuppertal.de über holen.py erneut mit HTTP 403 abgewiesen, Inhalt nicht prüfbar. Zwei Websuchen am 26.11.2026 (Brücke Fischertal freigegeben; Sperrung November 2026) fanden keine Meldung zur Freigabe oder zu einer neuen Frist. Kein Beleg. Offen; Nachblick Lokalpresse (WZ, Radio Wuppertal) bis 30.11.2026, sonst Entscheidung des Halters."
 ---
 
 ## Kontext

@@ -58,6 +58,16 @@ of that month. Left out: the theatre programme, the Rahovei tram junction (“by
 close to be a test), and the five other blocks “in 2027”, which have no date of their own. No
 Wayback Machine copy yet; each bet names the checksum of the keeper's local copy.
 
+Fourth scan, 6 November 2026: the keeper read the 6 press releases dated 31 October to 5 November
+2026. Three became bets: bukarest-2026-025 and -026 from the update on the 16 tram lots (Lot 9
+accepted in January 2027, Lot 11 finished in January 2027), and bukarest-2026-027, the open public
+debate on Bulevardul Magheru at the start of December. The same tram update now gives Lot 4 and
+Lot 6 a deadline of April 2028; that is noted on bukarest-2026-007, -009, -010 and -016, which keep
+their earlier dates. Left out: the Christmas market (an event), the tender deadlines for trams and
+trolleybuses (a date for offers, not a result), the monthly figures of the Local Police, the
+workers on site, and tram lots due in 2028 and 2029. No Wayback Machine copy yet; each bet names
+the checksum of the keeper's local copy.
+
 Reading the dates: a fixed day counts to that day; a month to its last day (“până în decembrie
 2027”, by December 2027, is read in favour of the City as by 31 December); “la sfârșitul lunii”
 (at the end of the month) to its last day; “până la finalul anului” (by the end of the year), “anul

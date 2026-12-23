@@ -27,6 +27,8 @@ vermerke:
     text: "Dates: the release shows datePublished 2026-10-30; this is used as the day the statement was made."
   - am: 2026-10-31
     text: "Archive: no Wayback copy yet. The keeper keeps a local copy of the source fetched on 2026-10-31 (not published), SHA-256 46a10da41e53dc76d617002abf677fda6601cda70a7a54e7a5194825f3d54f60."
+  - am: 2026-11-22
+    text: "Note, not a resolution (Claude for the keeper, Dauerlauf, search of stored releases, 2026-11-22; FORMAT §2.5: not before pruefung_am). A step towards Yes, not yet the event asked. The agenda of the College of Friday 20 November 2026 (https://cdn.uc.assets.prezly.com/9b0f2b76-bfb8-423e-88de-bf1284816e0c/-/inline/no/DAG_261120.pdf, published 2026-11-19) lists 2026_CBS_08146 “Aanpassing 1 van het meerjarenplan 2026 - 2031 - Goedkeuring” (adjustment 1 of the multi-year plan, approval). An agenda does not show that the College approved it, and the question asks about the city council, so look at the council's December agenda. Our own miss: this agenda was read on 2026-11-21 and set aside as “no bet” without linking it to this bet. Archive: https://web.archive.org/web/20261122032903/https://cdn.uc.assets.prezly.com/9b0f2b76-bfb8-423e-88de-bf1284816e0c/-/inline/no/DAG_261120.pdf (read back, same bytes). SHA-256 e809e4f80ec4285f5cfbc5210f9fb99b2ff5e6fb3bbb3d299036ef5d4990556a."
 ---
 
 ## Context

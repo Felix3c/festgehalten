@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Rotterdam book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-19."
   - am: 2026-10-19
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261019030056/https://www.rotterdam.nl/nieuw-collectiecentrum-meer-dan-1-miljoen-museumstukken-op-een-plek (saved and checked by the keeper on 2026-10-19; after unpacking it is byte-identical with the live page fetched on 2026-10-19 and contains the quote word for word). The keeper keeps a local copy of the source (not published), SHA-256 a2f0bef15d7bb839796ac15eb0027c6773cfe7e46ce6935a35c6bd47609d3ed8."
+  - am: 2026-11-15
+    text: "Since the Sunday link check of 2026-11-15 the source address answers HTTP 404 (still reachable on 2026-11-08). The Wayback Machine copy from 2026-10-19 named in the archive note above stays the reference; it was not fetched again today."
 ---
 
 ## Context

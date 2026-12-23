@@ -55,6 +55,32 @@ up) count as announced (`angekuendigt`, 1.00). A sentence with “prevista”, �
 aim, we want to be careful) counts as said with a reservation (`voraussichtlich`, 0.80). Where one
 sentence holds two statements, the bet names the part it rests on. Only the quoted sentence decides.
 
+Second reading, 1 November 2026: the keeper read the sitemap again and 46 new or changed releases
+dated up to 30 October 2026, under the same rules. Four became bets (genova-2026-015 to -018). “A fine
+2028” (at the end of 2028) is read as by 31 December 2028, “entro l’anno” (within the year) as by the
+end of the year in which it was said, and “si stima” (it is estimated) counts as a reservation.
+
+Third reading, 6 November 2026: the keeper read the sitemap again and 43 new or changed releases
+dated 31 October to 6 November 2026, under the same rules. Three became bets (genova-2026-019 to
+-021), all from one item of 4 November on students. “A partire da metà novembre” (from mid-November)
+is read as by 20 November, the end of the middle third of the month; “nel corso del mese di
+febbraio” (during February) as by 28 February 2027; “nel corso del 2027” (during 2027) as by 31
+December 2027; “puntando a” (aiming at) counts as a reservation. Spim is the City's own property
+company; its steps count as the City's when the City reports them as its own.
+
+Fourth reading, 13 November 2026: the keeper read the sitemap again and 33 new or changed releases
+dated 6 to 11 November 2026, and read 14 of them in full under the same rules. One became a bet
+(genova-2026-022, the signature of the updated protocol for workers in public contracts). The
+release on the council's question time of 11 November (asphalt in via Balbi and via XXV Aprile, the
+park of Villa Imperiale) stays out as a report of a City Council session.
+
+Fifth reading, 20 November 2026: the keeper read the sitemap again and 25 new or changed releases
+dated 13 to 18 November 2026, and read 8 of them in full under the same rules. Two became bets
+(genova-2026-023 and -024), both from one item of 12 November on the municipal surcharge on income
+tax. The 2027–2029 budget approved by the Giunta on 16 November stays out for its figures on debt
+and investment, which can only be checked in the accounts of 2028, and for the 187 new staff in
+2027, left out before as hard to check from outside.
+
 Language: this edition is in English. Quotations stay in the original Italian, exactly as
 published, including the typographic apostrophe (’) where the City used it. Two quotes are shorter
 than the published passage (genova-2026-004 ends inside a sentence, genova-2026-011 begins after the

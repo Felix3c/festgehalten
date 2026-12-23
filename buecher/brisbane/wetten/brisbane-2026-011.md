@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Brisbane book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-25 and again on 2026-10-27."
   - am: 2026-10-27
     text: "Archive: no Wayback copy with this wording yet; saving was not possible on 2026-10-27. The keeper keeps a local copy of the live page fetched on 2026-10-27 (not published), SHA-256 of its text (main content, markup removed, spaces collapsed) 829b70c137e587004bd1c4fee39bd3bccb2c526517075cefae79093b16ed4f8d."
+  - am: 2026-11-06
+    text: "Not resolved. On 2026-11-06 the project page (sitemap change 2026-11-04) shows status “In progress” and says “Works will take place from mid-October to late November 2026, weather and site conditions permitting.” That points to Yes, but it is the Council speaking about its own start, with no dated photo or notice of the first works; the keeper decides at `pruefung_am`. Local copy, SHA-256 ecb1951ed4d1390f80f8ec18277334e299d1bd445a1842e061b36b37398ac00e. The new end date is bet brisbane-2026-020."
 ---
 
 ## Context

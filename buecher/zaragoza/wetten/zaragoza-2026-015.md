@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Zaragoza book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-23."
   - am: 2026-10-23
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261023033354/https://www.zaragoza.es/sede/servicio/noticia/361688 (saved and checked by the keeper on 2026-10-23; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-23 (not published), SHA-256 ba955f661014be74754623f198fc3c75558613c8481a4de45b2c0142da349c5a."
+  - am: 2026-11-06
+    text: "Note (not a resolution): the City item of 2026-11-03 https://www.zaragoza.es/sede/servicio/noticia/365348 says of Arcosur: “finalizará sus obras este mismo año”; all modules are in place, porch and inside connections still missing. Nothing new on La Piraña. Both must be finished; the bet stays open. Local copy fetched 2026-11-06, SHA-256 4182d3e1a6c7d3deb75c192316621515da722c5b1d8c141cfedaa1a72bbbc33f. See also zaragoza-2026-018."
 ---
 
 ## Context

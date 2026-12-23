@@ -1,0 +1,11 @@
+# Zuordnung Wette -> Amtsperson (FORMAT.md §1.1 person, GB1 16.11.2026).
+# Nur wo die Person selbst spricht oder woertlich zitiert wird. Wetten-Koepfe bleiben unveraendert.
+zuordnungen:
+  - id: zagreb-2026-004
+    name: "Tomislav Tomašević"
+    amt: "Mayor of Zagreb"
+    zugeordnet_am: 2026-11-16
+  - id: zagreb-2026-012
+    name: "Tomislav Tomašević"
+    amt: "Mayor of Zagreb"
+    zugeordnet_am: 2026-11-16

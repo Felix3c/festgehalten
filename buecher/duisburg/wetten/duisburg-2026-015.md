@@ -17,14 +17,16 @@ prognosen:
     wert: 0.50
     hinterlegt_am: 2026-10-28
     art: geschaetzt
-ausgang: null
-aufgeloest_am: null
-beleg_ausgang: null
+ausgang: 1
+aufgeloest_am: 2026-12-21
+beleg_ausgang: https://www.dvg-duisburg.de/die-dvg/news-presse/pressemitteilung/dvg-hat-drei-bahnhaltestellen-im-duisburger-norden-modernisiert
 vermerke:
   - am: 2026-10-28
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard reihum, Duisburg zweiter Durchgang); Quelle am 28.10.2026 zweimal abgerufen, beide Kopien byte-gleich, Zitat beide Male wörtlich. robots.txt der DVG sperrt nur /typo3/."
   - am: 2026-10-28
     text: "Archiv: kein Save Page Now (Archiv-Sicherung wartet auf eine Entscheidung des Halters). Lokale Kopie der Quelle vom 28.10.2026: recherche/belege/2026-10-28-duisburg-dvg-haltestellen-norden.html, SHA-256 36853b564fff87400459804053d649de8a433f6c6a0bbcced9f5d8e4e397afd6."
+  - am: 2026-12-21
+    text: "Aufgelöst als Ja (1) (Dauerlauf, Guard Prüftag 21.12.2026, Abruf mit curl, robots.txt der DVG sperrt nur /typo3/). Beleg: DVG-Pressemitteilung vom 18.12.2026, zwei Tage vor dem Stichtag: »Die Duisburger Verkehrsgesellschaft AG (DVG) hat seit Mitte Oktober die Straßenbahnhaltestellen „Watereck“, „Pollenkamp“ und „Bärenstraße“ der Linie 903 im Duisburger Norden modernisiert.« Weiter: neue Wartehallen errichtet, Fahrgastinformation erneuert, taktiles Leitsystem erneuert, Pflaster ausgetauscht; damit sind alle in der Quelle vom 05.10. genannten Arbeiten an allen drei Haltestellen als erledigt gemeldet (Übersetzung: Fertigmeldung der DVG = Ja). Abruf 20.12.2026 und erneut 21.12.2026, beide Kopien byte-gleich, SHA-256 ee9bc7dea5ac35e3a8627d77be9ca00c62726fa78ba3de5e6a6cfb2be86ffcdd. Gleicher Beleg wie bei duisburg-2026-019. Grenze: Die Mitteilung nennt kein genaues Fertigdatum; sie ist aber vor dem Stichtag erschienen und in der Vergangenheitsform. Lokale Kopien: wettbuch-notizen/duisburg-belege/pruef-2026-12-20/ und pruef-2026-12-21/."
 ---
 
 ## Kontext

@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Zaragoza book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-23."
   - am: 2026-10-23
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261023033523/https://www.zaragoza.es/sede/servicio/noticia/354871 (saved and checked by the keeper on 2026-10-23; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-23 (not published), SHA-256 f6974bf620a8b414d6468e017fa453a752ef20d1a7c4cbbe221d0af5cfcfd118."
+  - am: 2026-10-28
+    text: "Not yet resolved (check day 2027-01-01). On 2026-10-26 the City reported that it has begun the works for the new Camisera park, with the first earth-moving on the site: \"El Ayuntamiento de Zaragoza ha dado comienzo a las obras de creación del nuevo parque de La Camisera, ubicado en el barrio del Oliver, con los primeros trabajos de movimiento de tierras en la zona.\" (https://www.zaragoza.es/sede/servicio/noticia/364908, checked live word for word by the keeper on 2026-10-28; local copy SHA-256 4dfc577b2fe1137cbb022ddded3c7aaa2583c249018dba4ae9c29fd1ad1152ba, not published; no archive copy yet). Under the Reading this City source would count for Yes on the check day."
 ---
 
 ## Context

@@ -117,3 +117,21 @@ def test_zweig_liest_aktuellen_branch(tmp_path: Path, monkeypatch):
 
     monkeypatch.setattr(subprocess, "run", fake_run)
     assert cli._zweig(tmp_path) == "hinterlegt-sammelbuch"
+
+
+def test_hilfe_schreibt_nichts_und_zeigt_aufruf(buch: Path, tmp_path: Path, capsys, monkeypatch):
+    # 01.11.2026: `bauen <buch> --help` legte einen Ordner "--help" mit der ganzen Seite an.
+    monkeypatch.chdir(tmp_path)
+    for schalter in ("--help", "-h"):
+        rc = cli.main(["bauen", str(buch), schalter])
+        assert rc == 0
+        assert not (tmp_path / schalter).exists()
+        assert "Aufruf:" in capsys.readouterr().out
+
+
+def test_unbekannter_schalter_wird_kein_ausgabe_ordner(buch: Path, tmp_path: Path, capsys, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    rc = cli.main(["bauen", str(buch), "--quatsch"])
+    assert rc == 2
+    assert not (tmp_path / "--quatsch").exists()
+    assert "--quatsch" in capsys.readouterr().err

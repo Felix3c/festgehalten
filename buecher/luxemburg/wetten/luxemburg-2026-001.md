@@ -27,6 +27,10 @@ vermerke:
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261019193745/https://www.vdl.lu/fr/actualites/presentation-du-premier-e-reider-dans-lespace-public (checked by the keeper; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-19 (not published), SHA-256 5462d1472e3d7c09de83399f4020cfefaab0f434b1c2e0320c61f0efa1efba61."
   - am: 2026-10-19
     text: "Licence: the quote is from “vdl.lu - Site Internet de la Ville de Luxembourg”, https://www.vdl.lu/fr/actualites/presentation-du-premier-e-reider-dans-lespace-public, published under Creative Commons BY-SA 3.0 LU (https://creativecommons.org/licenses/by-sa/3.0/lu/); the quote stays under that licence."
+  - am: 2026-11-01
+    text: "Check date, left open. On 2026-11-01 the City's item is unchanged and a web search found no City source or dated photo showing the third E-Reider in the Parc de Gasperich in service. Absence of a report is not an outcome; looked at again by 31 January 2027 at the latest, then No if nothing shows it in service by 31 October 2026."
+  - am: 2026-11-18
+    text: "Looked at again on 2026-11-18, still open, no proof either way. The City's item (fetched 2026-11-18, SHA-256 9975d90f…60715026) is unchanged. The first page of the City's news list (https://www.vdl.lu/fr/actualites, fetched 2026-11-18, SHA-256 76806ab2…dafdb3acc, items back to 28.10.2026) has no item on the E-Reider. The rule in the note of 2026-11-01 stays: last look by 31 January 2027, then No if nothing shows it in service by 31 October 2026."
 ---
 
 ## Context

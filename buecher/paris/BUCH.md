@@ -46,6 +46,14 @@ repository. For each source there is a link to a Wayback Machine copy, and the S
 checksum of the keeper's local copy. Quotes were checked against the text after collapsing
 repeated spaces.
 
+Second reading, 1 November 2026: the keeper fetched the releases so far known by title only,
+searched them for dates and numbers, read the likely ones in full, and searched the press kit
+of 14 October again. Four became bets
+(paris-2026-008 to -011). Most of the rest are crisis notices (heat, storms, riots) with no promise
+that runs into the future. The rating agencies’ forecasts are theirs, not the City’s, and “Nous
+reconstruirons les Enfants Rouges” has no date, so neither is a bet. Bet 009 comes from a joint
+release that the City published on its own site, although the State decides; the bet says so.
+
 The "Computer" in this book is a language model (Claude, Anthropic) with access to public
 sources, not special software. It stands in the same list as the City, under the same rules.
 

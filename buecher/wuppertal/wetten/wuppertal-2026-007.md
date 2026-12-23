@@ -25,6 +25,8 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle abgerufen 04.10.2026."
   - am: 2026-10-04
     text: "Archiv: Save Page Now am 04.10.2026 abgewiesen (HTTP 520). Lokale Kopie der Quelle: recherche/belege/2026-10-04-wuppertal-spielplatz-ludgerweg.html, SHA-256 faa4ec7919b6a16603fa060a8822534e69d1199686ef0b76afb3ec6bea2a875b."
+  - am: 2026-12-21
+    text: 'Prüftag 21.12.2026 (Dauerlauf): kein Beleg, Wette bleibt offen. wuppertal.de antwortet über holen.py mit HTTP 403 (Quelle, Pressemeldungen November und Dezember 2026); die Seiten wurden nicht anders abgerufen. Eine Websuche am 21.12.2026 („Spielplatz Ludgerweg Wuppertal freigegeben“) fand keine Meldung zur Freigabe. Nächster Blick: Pressemeldungen Dezember 2026 von Hand im Browser des Halters oder Lokalpresse (WZ). Lokaler Ordner: wettbuch-notizen/wuppertal-belege/pruef-2026-12-21/ (leer, Abrufe gesperrt).'
 ---
 
 ## Kontext

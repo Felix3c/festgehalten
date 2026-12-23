@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Helsinki book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-18."
   - am: 2026-10-18
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261018085231/https://www.hel.fi/en/news/tram-services-to-laajasalo-to-begin-on-7-november (saved and checked by the keeper on 2026-10-18, the copy contains the quote word for word). The keeper keeps a local copy of the source fetched on 2026-10-18 (not published), SHA-256 81fdfeb943f3ade60ce17e10a27cb314224bbf142006c20b793afe1a5523daf9."
+  - am: 2026-11-08
+    text: "Check day 2026-11-08 (Dauerlauf): source release (SHA-256 af8d2ccb…) and the City news list (d308e8b9…) fetched via holen.py; newest tram item is the release of 26.10.2026 “Tram services on Kruunusillat to begin on 7 November”, still an announcement. hsl.fi answered HTTP 403, not bypassed. Web search on 2026-11-08 found no report that routes 11 and 12 ran on 7 November. No proof, open; not resolved."
 ---
 
 ## Context

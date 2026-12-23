@@ -80,7 +80,7 @@ ANZEIGE_HEADER = [
 ANZEIGE_BELEG_ORDNER = "belege-anzeige"
 ANZEIGE_QUELLE = "anzeige"
 ANZEIGE_BEREICH = "meldeangelegenheiten"
-USER_AGENT = "Mozilla/5.0 (wettbuch koeln-wartezeit messen.py)"
+USER_AGENT = "Mozilla/5.0 (messen.py)"
 FEED_TIMEOUT_SEKUNDEN = 20
 WAYBACK_TIMEOUT_SEKUNDEN = 30
 

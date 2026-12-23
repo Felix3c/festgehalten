@@ -25,6 +25,8 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard weiterbauen, Regel Großstadt-Bücher Felix 05.10./17.10.2026); Quelle zuerst gelesen und erneut abgerufen am 17.10.2026, Zitat wörtlich gegen den Text geprüft."
   - am: 2026-10-17
     text: "Archiv: https://web.archive.org/web/20261017101939/https://ru.muenchen.de/2026/169/Beschleunigung-von-Bauantragsverfahren-und-Bauleitplanung-in-staedtischen-Genehmigungsprozessen-125964 (am 17.10.2026 geprüft, die Kopie enthält das Zitat wörtlich). Der Halter hat eine lokale Kopie der am 17.10.2026 abgerufenen Quelle (nicht veröffentlicht), SHA-256 ddea9ed8bf8ac264be923c3fd5bc43eb5889412d75d0a98ecf8751433dab9c50."
+  - am: 2026-12-21
+    text: "Prüftag 21.12.2026 (Dauerlauf, Abruf über holen.py): kein Beleg, Wette bleibt offen. Das Ratsinformationssystem risi.muenchen.de sperrt ClaudeBot per robots.txt, nicht abgerufen. Volltextsuche bei München Transparent nach „Beschleunigung Bauantragsverfahren Bauleitplanung“ (SHA-256 e29d50ba4853607c22f0fbecbb8f32dc65339a630ea7a30c1d04992c7affe373) findet nur den Antrag A 06124 vom 02.12.2025, keine Beschlussvorlage mit dem Prüfergebnis. Grenze: München Transparent spiegelt das RIS mit Verzug (neuester Treffer einer Parallelsuche 12.11.2026); eine Vorlage aus Ende November/Dezember kann fehlen. Websuche am 21.12.2026 ebenfalls ohne Treffer. Nächster Blick: RIS von Hand (Halter) oder Rathaus Umschau Januar 2027. Lokale Kopien: wettbuch-notizen/muenchen-belege/pruef-2026-12-21/."
 ---
 
 ## Kontext

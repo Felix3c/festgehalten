@@ -11,6 +11,9 @@ Ergebnis ist eine Tabelle: recherche/archiv-quellen.csv (id, quelle, archiv, sta
 Aufruf:  python werkzeuge/archivsicherung.py buecher [weitere Ordner …] [--speichern] [--nur-live] [--max N]
 Ohne --speichern wird nur nach vorhandenen Kopien gesucht, nichts beim Archiv angestoßen.
 Läuft fortsetzbar: Zeilen mit Status ok/pdf_ok werden übersprungen.
+Mit --pruefung-bis JJJJ-MM-TT nur offene Wetten mit Prüftag bis dahin, mit --ids nur die genannten.
+Mit --beleg ID URL eine Beweis-Meldung sichern (Zeile in recherche/archiv-belege.csv); es zählt nur eine
+Kopie vom Fundtag, eine ältere wird als vorhanden_veraltet vermerkt (Exit 1).
 Mit --luecken nur auflisten, welche Wetten noch gar keine Zeile haben (kein Netz, Exit 1 bei Lücken).
 """
 from __future__ import annotations
@@ -23,13 +26,13 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import requests
 import yaml
 
-UA = "festgehalten-archivsicherung/0.1 (+https://felix3c.github.io/festgehalten/)"
+UA = "archivsicherung/0.1"
 SPALTEN = ["id", "quelle", "archiv", "status", "zitat_live", "fehlt", "geprueft_am"]
 FERTIG = {"ok", "pdf_ok"}
 PAUSE_SPEICHERN = 15  # Sekunden zwischen Save-Page-Now-Aufrufen (ohne Konto gedrosselt)
@@ -83,6 +86,8 @@ def wetten_sammeln(ordner: list[Path]) -> list[dict]:
             gesehen.setdefault(str(kopf["id"]), {
                 "id": str(kopf["id"]), "quelle": str(kopf["quelle"]).strip(),
                 "zitat": str(kopf.get("zitat") or ""),
+                "pruefung_am": str(kopf.get("pruefung_am") or ""),
+                "offen": kopf.get("ausgang") in (None, ""),
             })
     return sorted(gesehen.values(), key=lambda w: w["id"])
 
@@ -223,6 +228,67 @@ def offene_wetten(wetten: list[dict], tabelle: dict[str, dict], nur_live: bool,
     return offen
 
 
+def faellig_bis(wetten: list[dict], bis: str) -> list[dict]:
+    """Offene Wetten, deren Prüftag spätestens am Stichtag (JJJJ-MM-TT) liegt."""
+    return [w for w in wetten if w.get("offen") and w.get("pruefung_am") and w["pruefung_am"] <= bis]
+
+
+def nur_ids(wetten: list[dict], ids: list[str]) -> list[dict]:
+    """Genau die genannten Wetten (z. B. die neuen eines Guard-Durchgangs)."""
+    gewollt = set(ids)
+    return [w for w in wetten if w["id"] in gewollt]
+
+
+BELEG_SPALTEN = ["id", "url", "archiv", "status", "geprueft_am"]
+BELEG_TRAEGT = {"vorhanden", "gesichert"}
+
+
+def vom_fundtag(archiv: str, fundtag: date) -> bool:
+    """Trägt die Kopie den Fundtag? Wayback stempelt in UTC, der Fundtag ist der Tag hier vor Ort."""
+    m = re.search(r"/web/(\d{14})(?:id_)?/", archiv)
+    if not m:
+        return False
+    try:
+        zeit = datetime.strptime(m.group(1), "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return False
+    return zeit.astimezone().date() == fundtag
+
+
+def beleg_sichern(sitzung: requests.Session, wid: str, url: str, tabelle: Path) -> dict:
+    """Beweis-Meldung (Vermerk „spricht für Ja/Nein“) ins Webarchiv; Zeile an recherche/archiv-belege.csv.
+
+    Ohne Zitat-Prüfung: Die Meldung ist der Beleg selbst, gesichert wird ihr Stand am Fundtag.
+    Eine ältere Kopie bleibt in der Zeile sichtbar, trägt aber nicht.
+    """
+    fundtag = date.today()
+    zeile = {"id": wid, "url": url, "archiv": "", "status": "", "geprueft_am": fundtag.isoformat()}
+    try:
+        zeile["archiv"] = vorhandene_kopie(sitzung, url) or ""
+        if vom_fundtag(zeile["archiv"], fundtag):
+            zeile["status"] = "vorhanden"
+        else:
+            neu = kopie_anstossen(sitzung, url)
+            time.sleep(PAUSE_SPEICHERN)
+            zeile["archiv"] = neu or zeile["archiv"]
+            if neu and vom_fundtag(neu, fundtag):
+                zeile["status"] = "gesichert"
+            elif zeile["archiv"]:
+                zeile["status"] = "vorhanden_veraltet"
+            else:
+                zeile["status"] = "speichern_fehlgeschlagen"
+    except (requests.RequestException, ValueError) as e:
+        zeile["status"] = f"fehler {type(e).__name__}"
+    neu_datei = not tabelle.exists()
+    tabelle.parent.mkdir(parents=True, exist_ok=True)
+    with tabelle.open("a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=BELEG_SPALTEN)
+        if neu_datei:
+            w.writeheader()
+        w.writerow(zeile)
+    return zeile
+
+
 def ohne_zeile(wetten: list[dict], tabelle: dict[str, dict]) -> list[str]:
     """Wetten, die in der Tabelle gar nicht vorkommen (Archiv steht dann höchstens im Vermerk)."""
     return [w["id"] for w in wetten if w["id"] not in tabelle]
@@ -256,8 +322,20 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--max", type=int, default=0, help="höchstens N Wetten bearbeiten (0 = alle)")
     p.add_argument("--luecken", action="store_true",
                    help="ohne Netz: Wetten ohne Tabellenzeile auflisten, Exit 1 wenn welche fehlen")
+    p.add_argument("--pruefung-bis", metavar="JJJJ-MM-TT",
+                   help="nur offene Wetten mit Prüftag bis zu diesem Tag")
+    p.add_argument("--ids", nargs="+", default=None, help="nur diese Wetten (z. B. neue eines Durchgangs)")
+    p.add_argument("--beleg", nargs=2, metavar=("ID", "URL"),
+                   help="eine Beweis-Meldung zu Wette ID ins Archiv, Zeile in --beleg-tabelle")
+    p.add_argument("--beleg-tabelle", type=Path, default=Path("recherche/archiv-belege.csv"))
     a = p.parse_args(argv)
 
+    if a.beleg:
+        sitzung = requests.Session()
+        sitzung.headers["User-Agent"] = UA
+        z = beleg_sichern(sitzung, a.beleg[0], a.beleg[1], a.beleg_tabelle)
+        print(f"{z['id']}: {z['status']} {z['archiv']}")
+        return 0 if z["status"] in BELEG_TRAEGT else 1
     tabelle = tabelle_lesen(a.tabelle)
     if a.luecken:
         fehlen = ohne_zeile(wetten_sammeln(a.ordner), tabelle)
@@ -265,7 +343,12 @@ def main(argv: list[str] | None = None) -> int:
             print(i)
         print(f"Ohne Zeile in {a.tabelle}: {len(fehlen)}")
         return 1 if fehlen else 0
-    offen = offene_wetten(wetten_sammeln(a.ordner), tabelle, a.nur_live, a.nur_neue)
+    wetten = wetten_sammeln(a.ordner)
+    if a.pruefung_bis:
+        wetten = faellig_bis(wetten, a.pruefung_bis)
+    if a.ids:
+        wetten = nur_ids(wetten, a.ids)
+    offen = offene_wetten(wetten, tabelle, a.nur_live, a.nur_neue)
     if a.max:
         offen = offen[: a.max]
     sitzung = requests.Session()

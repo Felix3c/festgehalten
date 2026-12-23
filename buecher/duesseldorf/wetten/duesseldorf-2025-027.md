@@ -31,6 +31,8 @@ vermerke:
     text: "Zitat nicht wörtlich; Wortlaut der Quelle: »Der rund 106 Millionen Euro teure Neubau wird zum Schuljahr 2026/27 von der Schule bezogen.« (Quelle am 09.10.2026 abgerufen, SHA-256 beginnt 298eaf51c2c52c09; Vermerk nach Beschluss Frage 61 vom 04.10.2026, Kopf unverändert)."
   - am: 2026-10-15
     text: "6. Lauf 15.10.2026: Einweihung am 09.10.2026 mit OB Keller, Ministerin Feller und Königin Silvia. News4teachers (dpa-Material, 09.10.2026): Keller nannte das Luisen-Gymnasium „mit 106 Millionen Euro das größte Projekt der Schulbau-Offensive“, „Das ist ein stolzer Preis, aber er ist es wirklich wert.“ (Archiv web/20261015022611, Kopie recherche/belege/2026-10-15-duesseldorf-027-news4teachers.html); WZ 10.10.2026 ebenso „106 Millionen Euro teuren Neubaus“. Teilbefund: Die Stadt nennt bei der Übergabe weiter die Planzahl, keine Kostenfeststellung oder Abrechnung. Nicht aufgelöst (Frage nach tatsächlichen Kosten); nächster Blick: Abrechnungsvorlage im Schulausschuss oder Jahresabschluss 2026."
+  - am: 2026-11-22
+    text: "Vermerk, keine Auflösung (Dauerlauf, DU-ST, 22.11.2026, über holen.py): duesseldorf.de ist wieder lesbar; Meldung der Stadt vom 31.08.2026 zum Schulstandort Völklinger Straße abgerufen (SHA-256 beginnt a287dfe2b365d943), sie betrifft den Radweg und nennt keine Baukosten der Schule. Websuche nach Kostenfeststellung, Schlussrechnung oder Mehrkosten: kein Treffer. luisen-gymnasium.de nicht abgerufen (robots.txt HTTP 503). Sitzungsunterlagen nicht gesichtet. Nächster Blick: Abrechnungsvorlage oder Jahresabschluss 2026. Kopie wettbuch-notizen/duesseldorf-belege/dust-2026-11-22/."
 ---
 
 ## Kontext

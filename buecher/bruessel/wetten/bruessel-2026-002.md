@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Brussels book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-18."
   - am: 2026-10-18
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261018120426/https://www.bruxelles.be/projet-verdurisation-pentagone (saved and checked by the keeper on 2026-10-18; after unpacking it is byte-identical with the live page fetched on 2026-10-18 and contains the quote word for word). The keeper keeps a local copy of the source (not published), SHA-256 32a9bcd2a3e0118a0b9604fc3530b5aef4e82e35d080935f4487ea37e8161a42."
+  - am: 2026-12-17
+    text: "Note, not resolved (Claude for the keeper, Dauerlauf, check round PT34 17.12.2026). On 17.12.2026 the domains bruxelles.be and brussels.be did not resolve at all: the local resolver and Cloudflare DNS both answered SERVFAIL (Cloudflare: No Reachable Authority at delegation bruxelles.be), so the source page could not be fetched again (outage on the City side, nothing circumvented). The Wayback Machine holds no copy newer than the keeper's own of 18.10.2026. Three web searches (street name with trees planted, Pentagon greening project with bx1/Bruzz) only returned the old future wording of the source page and no report of the planting in rue du Vieux Marché aux Grains or of a delay. Yes needs a source or a dated photo showing the trees; a No only from missing evidence would be a No from silence. Stays open; next attempt as soon as bruxelles.be answers again."
 ---
 
 ## Context

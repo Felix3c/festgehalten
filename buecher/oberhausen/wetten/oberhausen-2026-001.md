@@ -25,6 +25,8 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle am 05.10.2026 zweimal abgerufen, Zitat beide Male wörtlich."
   - am: 2026-10-05
     text: "Archiv: https://web.archive.org/web/20261005051849/https://www.oberhausen.de/de/index/rathaus/aktuelle-pressemeldungen/meldungen_2026/zweithoechste_foerdersumme_in_nrw_oberhausen_erhaelt_2026_rund_152_millionen_euro_staedtebaufoerderung.php (Archivkopie vom 05.10.2026, Zitat am 05.10.2026 wörtlich in der Archivkopie geprüft). Lokale Kopie der Quelle vom 05.10.2026: recherche/belege/2026-10-05-oberhausen-steganlage-hans-sachs-berufskolleg.html, SHA-256 51ae844aa1771e562629db8b8d48ca64a52b078ca0180f7bea48c1f2fa0ed641."
+  - am: 2026-12-17
+    text: "Prüfrunde PT34 am 17.12.2026 (Claude für den Halter, Dauerlauf): bleibt offen, kein Beleg für Ja und keiner für Nein. Ausgangsmeldung am 17.12.2026 über holen.py neu abgerufen (SHA-256 35aa983b8b4b4185c0cf221d3caa6353e89e32ce8fd9ca9bb58491694b3f1282), Zitat unverändert. Pressemeldungs-Liste der Stadt (aktuelle-pressemeldungen.php, Seiten 1–15, 17.12. zurück bis 21.07.2026, 149 Meldungen) ohne Meldung zur Steganlage oder zum Hans-Sachs-Berufskolleg; einzige Brückenschlag-Meldung ist die Planungswerkstatt Marktstraße, ohne Steganlage. Zwei Websuchen (17.12.) ohne Bericht über Fertigstellung oder Verzug. Kleine Fertigstellungen meldet die Stadt nicht immer; Schweigen ist kein Nein. Nächster Versuch: Stadtteilmanagement Brückenschlag, Lokalpresse WAZ/NRZ Oberhausen. Lokale Kopien in wettbuch-notizen/pt34-2026-12-17-zk/."
 ---
 
 ## Kontext

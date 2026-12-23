@@ -25,6 +25,10 @@ vermerke:
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026); Quelle abgerufen 04.10.2026."
   - am: 2026-10-04
     text: "Archiv: Save Page Now am 04.10.2026 abgewiesen (HTTP 520). Lokale Kopie der Quelle: recherche/belege/2026-10-04-wuppertal-baeder-oeffnungszeiten.html, SHA-256 1ea74818e629932f3a1b314fe91278694e2a6d295c9eab366941774e6eb9e2ab."
+  - am: 2026-11-17
+    text: "Vermerk, keine Auflösung (Dauerlauf, Guard Prüftag 17.11.2026, über holen.py). Kein öffentlicher Beleg abrufbar: wuppertal.de liefert für die Pressemeldungen November 2026 (https://www.wuppertal.de/presse/meldungen/meldungen-2026/november/), die Quelle (…/september/baeder-oeffnungszeiten.php) und https://www.wuppertal.de/baeder am 17.11.2026 HTTP 403, wie schon seit dem 06.11. Die Westdeutsche Zeitung (wz.de) sperrt ClaudeBot per robots.txt, die Cronenberger Woche antwortete mit HTTP 429. Nichts umgangen. Weder eine Wiedereröffnung noch eine Verlängerung der Schließung ist belegt, darum offen. Weiter suchen bis ~30.11. mit je einem Abrufversuch bei wuppertal.de; bleibt die Stadtseite gesperrt, muss der Halter selbst nachsehen (Bäderseite der Stadt, Aushang am Bad)."
+  - am: 2026-11-20
+    text: "Vermerk, keine Auflösung (Dauerlauf, Guard Nachblick 20.11.2026, über holen.py). https://www.wuppertal.de/presse/meldungen/meldungen-2026/november/ liefert am 20.11.2026 wieder HTTP 403 (seit 06.11.). Nichts umgangen, kein Beleg. Ein weiterer Abrufversuch bis ~30.11.; sonst muss der Halter selbst nachsehen."
 ---
 
 ## Kontext

@@ -17,14 +17,16 @@ prognosen:
     wert: 0.85
     hinterlegt_am: 2026-10-24
     art: geschaetzt
-ausgang: null
-aufgeloest_am: null
-beleg_ausgang: null
+ausgang: 1
+aufgeloest_am: 2026-11-13
+beleg_ausgang: https://www.nuernberg.de/internet/jugendamt/aktuell_100407.html
 vermerke:
   - am: 2026-10-24
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Guard Nürnberg-Buch; Regel Großstadt-Bücher Felix 05.10./17.10.2026); Quelle gelesen und am 24.10.2026 (~05:20 MESZ) abgerufen, Zitat wörtlich gegen den Text geprüft."
   - am: 2026-10-24
     text: "Archiv: https://web.archive.org/web/20261008131656/https://www.nuernberg.de/presse/mitteilungen/pm_28255.html (am 24.10.2026 geprüft, die Kopie enthält das Zitat wörtlich). Der Halter hat eine lokale Kopie der am 24.10.2026 abgerufenen Quelle (nur privat, nicht veröffentlicht), SHA-256 5781e1cddd7d9c995e7ebbb8d11dfaa1b3ee1bcd3fc1f8b44205b6512075e2b5."
+  - am: 2026-11-13
+    text: "Aufgelöst durch Claude für den Halter (Dauerlauf, Guard Prüftag PT17, 13.11.2026): Ja. Beleg: Seite des Jugendamts „Neuer Standort des Jugendamts im Stadthaus Q“ (https://www.nuernberg.de/internet/jugendamt/aktuell_100407.html, am 13.11.2026 über holen.py abgerufen, SHA-256 e7afe78e73957f1fbb8d54feae57f9ffcc42f8781d3d2a8e81e5b2b51a52871f): „Das Jugendamt Nürnberg ist mit seiner Zentrale und weiteren Dienststellen in das Stadthaus Q im ehemaligen Quelle-Versandzentrum umgezogen.“ und „Seit Mittwoch, 11. November 2026, sind wir am neuen Standort für Sie da.“ Betroffen laut Seite unter anderem der Hauptstandort Dietzstraße 4 mit Jugendamtsleitung. Die Startseite des Amts (https://www.nuernberg.de/internet/jugendamt/, SHA-256 8aaf2fd2…) sagt dasselbe; ihr Kontaktkasten nennt noch die Dietzstraße 4 (nicht nachgezogen, ändert den Ausgang nicht). Eine eigene Pressemitteilung zum Umzug gab es bis 13.11. nicht (press_release_new.json, 4.000 Meldungen, am 13.11.2026 durchsucht)."
 ---
 
 ## Kontext

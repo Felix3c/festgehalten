@@ -45,6 +45,17 @@ Frankenschnellweg-Ausbau ab Februar 2027, die Felsenstraße, die mobile Sauna im
 weiterer Ämter ins Stadthaus Q) kommen dazu, sobald es eine Archivkopie gibt. Weggelassen wurde der erste
 neue Aufzug am U-Bahnhof Flughafen („Mitte Oktober 2026“), weil sein Termin vor dem Buch lag.
 
+Ein zweiter Durchgang am 06.11.2026 las die 73 Meldungen vom 21.10. bis 05.11.2026. Dazu kam eine Wette
+(Spielplatz am Aufseßplatz). Zwei weitere Kandidaten mit Termin (Gehwege am Röthenbach Center bis 11.12.2026,
+Baubeginn am Bahnhof Märzfeld im Dezember 2026) warten noch auf eine Archivkopie, ebenso die neun von oben.
+Baustellen von wenigen Tagen und Veranstaltungstermine blieben draußen.
+
+Ein dritter Durchgang am 13.11.2026 fand vier neue Kandidaten, noch ohne Archivkopie. Am 20.11.2026 hatte das
+Internet Archive zwei davon gesichert; sie kamen dazu (Krugstraße und Helmstraße bis 07.12.2026, Außenanlage
+des Museums Industriekultur bis Ende 2027). Die übrigen warten weiter, dazu der Umzug des Sozialamts ins
+Stadthaus Q (ab 09.12.2026) und die datierten Zusagen aus der Haushaltsrede des Oberbürgermeisters vom
+19.11.2026.
+
 Wahl: Die bayerische Kommunalwahl war im März 2026, die nächste ist 2032. Kein Prüftag fällt in einen
 Wahlkampf.
 

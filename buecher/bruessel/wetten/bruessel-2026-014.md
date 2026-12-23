@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Brussels book; large cities first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-18."
   - am: 2026-10-18
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261018175357/https://www.beliris.be/actualites/travaux-avenuedesjacinthes-latinis.html (saved and checked by the keeper on 2026-10-18; after unpacking it is byte-identical with the live page fetched on 2026-10-18 and contains the quote word for word). The keeper keeps a local copy of the source (not published), SHA-256 6d244440b323363c0527732880cbea9cd60836191744f8fc4fd6c2149092db65."
+  - am: 2026-11-28
+    text: "Later news, read on 2026-11-28 (no outcome yet, the question is unchanged). Beliris news item of 2026-11-20 (https://www.beliris.be/actualites/boulevard-lambermont-phase4.html): the fourth and last stage of the east side lane of boulevard Lambermont starts on Monday 23 November 2026, estimated at 210 working days. That stage has its own bet, bruessel-2026-024. The page does not repeat the end date of the whole project."
 ---
 
 ## Context

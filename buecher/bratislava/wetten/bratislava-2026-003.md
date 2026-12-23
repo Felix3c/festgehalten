@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, task Bratislava book; large cities and capitals first, Felix 17.10.2026); source read and quote checked word for word on 2026-10-19."
   - am: 2026-10-19
     text: "Archive: Wayback Machine copy https://web.archive.org/web/20261019183625/https://bratislava.sk/spravy/pod-mostom-apollo-bude-novy-skatepark (checked by the keeper on 2026-10-19; it contains the quote word for word). The keeper keeps a local copy of the live page fetched on 2026-10-19 (not published), SHA-256 dcc08563861efc8605a7c80c50168478c96d433cbca1c20edc82959f01830539."
+  - am: 2026-12-17
+    text: "Note, not a resolution (Claude for the keeper, Dauerlauf, PT34 2026-12-17). City sitemaps sitemap-0.xml and sitemap-1.xml fetched through holen.py on 2026-12-17 (newest entry 2026-12-08): no City item on the Apollo skatepark after the source item (its own page last changed 2026-08-03); news items from October to December about public spaces (Dúbravka, Zochova, Ružinovská radiála) do not mention it. Two web searches (Slovak and English) found no report of completion, opening or delay, only the older volunteer-built »miniskatepark Apollo« in Petržalka, which is a different thing. The Reading asks for a City source or a dated photo for Yes; a No only from missing evidence would be a No from silence. Local copies (not published): sitemap-0.xml SHA-256 9f377af0de5661be93e5cf88bf3645edf080caba20f7db893d9ee1bc5f81c063, sitemap-1.xml SHA-256 fae9da26b41ce065465891d9861d6d3943e4f31e03454758dc4cee08a149fd17. Question to the keeper: No now for lack of evidence, or ask the City (Magistrát) first?"
 ---
 
 ## Context

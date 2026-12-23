@@ -27,6 +27,10 @@ vermerke:
     text: "Quelle ist die Schnittstelle des Presseportals der Stadt (Feld plain_article); Leseansicht derselben Mitteilung: https://www.stadt-muenster.de/aktuelles/pressemitteilungen#/item/1229716."
   - am: 2026-10-16
     text: "Archiv: https://web.archive.org/web/20261016030014/https://pressemitteilungen.stadt-muenster.de/api/item/1229716 (beide Zitatteile am 16.10.2026 wörtlich in der Archivkopie geprüft). Lokale Kopie der Quelle: recherche/belege/2026-10-16-muenster-item-1229716.json, SHA-256 9cbb35fe9520469f6aaf262ea990ec6e04a71e8d0747b9e6d332ac57908293c2."
+  - am: 2026-11-05
+    text: "Vorab-Prüfgang vor pruefung_am (Dauerlauf): Presseportal-Schnittstelle api/items Seite 1–2 am 05.11.2026 über holen.py (SHA-256 ac43fbce…, eae0b191…, Mitteilungen bis 05.11. 12:55): keine Mitteilung zur Annette-von-Droste-Hülshoff-Straße (weder Freigabe noch Verlängerung). Offen, kein Beleg; Prüfung am 07.11."
+  - am: 2026-11-07
+    text: "Prüftag 07.11.2026 (Dauerlauf, nur lesen): Presseportal-Schnittstelle api/items Seite 1–2 am 07.11.2026 ~00:55 über holen.py (SHA-256 93846581…, 0791560a…, Mitteilungen bis 06.11. 12:45): keine Mitteilung zur Freigabe oder Verlängerung der Sperrung (Treffer „Annette-von-Droste-Hülshoff-Straße“ nur als Ort der Kranzniederlegung am 14.11., Mitteilung 1231461, kein Beleg). Fahrplanänderungsseite der Stadtwerke gab 404. Websuche ohne Freigabe-Meldung. Kein Beleg, nicht aufgelöst (Dauerlauf löst ohne Beleg nicht auf, Entscheidung über Nein beim Halter)."
 ---
 
 ## Kontext

@@ -27,6 +27,10 @@ vermerke:
     text: "Quelle ist die Schnittstelle des Presseportals der Stadt (Feld plain_article, Leerraum vereinheitlicht); Leseansicht derselben Mitteilung: https://www.stadt-muenster.de/aktuelles/pressemitteilungen#/item/1227091."
   - am: 2026-10-04
     text: "Archiv: https://web.archive.org/web/20261004171143/https://pressemitteilungen.stadt-muenster.de/api/item/1227091 (Zitat am 04.10.2026 wörtlich in der Archivkopie geprüft). Lokale Kopie der Quelle: recherche/belege/2026-10-04-muenster-item-1227091.json, SHA-256 c4e00c7864564febc94e7f419deba1dd1a75c52022a8ce370dd753791be345a7."
+  - am: 2026-11-09
+    text: "Prüftag 09.11.2026 (Dauerlauf): nicht aufgelöst, offen. Bäderseite Hallenbad Wolbeck (https://www.stadt-muenster.de/sportamt/baeder/hallenbad-wolbeck, abgerufen 09.11.2026, lokale Kopie recherche/belege/2026-11-09-muenster-hallenbad-wolbeck.html, SHA-256 f96e886130aa62c0734d7cb1b362402fb4c1beb8b70f527184908b4b1e9891bb) nennt weiter „7./8. November 2026“ als ersten Öffnungstag, ohne Absage, aber auch ohne Rückblick; Quelle byte-gleich mit 04.10.2026; Websuche nur mit Ankündigungen. Ein Plan ist kein Beleg, dass geöffnet war. Gesucht: Rückblick der Stadt oder Westfälische Nachrichten/ms-aktuell nach dem Wochenende."
+  - am: 2026-11-12
+    text: "Nachfassen 12.11.2026 (Dauerlauf, PT13): weiter offen. Presseportal der Stadt (Schnittstelle https://pressemitteilungen.stadt-muenster.de/api/items?page=1, abgerufen 12.11.2026, SHA-256 b8286a4b3c740824b6bb39529c970fa90867f2db6172ba0820b9a7d1ce7d72e2) zeigt zwei neue Mitteilungen zu Roxel (1231468 vom 06.11.2026 „Rohrbruch: Hallenbad Roxel bleibt geschlossen“, 1231987 vom 12.11.2026 „Nach Rohrbruch: Hallenbad Roxel öffnet Montag“). Beide sagen nur, dass der öffentliche Badebetrieb vom 14./15.11. ersatzweise im Hallenbad Wolbeck stattfindet. Das spricht dafür, dass der Wochenendbetrieb in Wolbeck läuft, belegt aber nicht, dass am 07. oder 08.11.2026 geöffnet war. Kein Rückblick, keine Absage. Gesucht bleibt ein Beleg für das Auftaktwochenende."
 ---
 
 ## Kontext

@@ -25,6 +25,8 @@ vermerke:
     text: "Entered by Claude for the keeper (Dauerlauf, Guard: Copenhagen news since 9 October 2026); source read and quote checked word for word on 2026-10-25."
   - am: 2026-10-25
     text: "Archive: no Wayback Machine copy of the release on 2026-10-25 (availability check empty); the keeper keeps a local copy of the source (not published), SHA-256 c0e79ca006807fc97179a5ef7f6f10af8da98b7fe6a47e4bd2ed277e3af6d441."
+  - am: 2026-12-17
+    text: "Note (Claude for the keeper, Dauerlauf, review round PT34; not due before 2027-04-01): the City's opening release “Nu åbner Københavns nye vandkulturhus KAI”, dated 05.12.2026, still says “Den udendørs dyppezone og badezone i havnen er gratis at benytte, men åbner først i starten af 2027” and repeats “De udendørs bademuligheder er ikke fuldt færdigbyggede til 5. dec. 2026 og forventes åbnet primo 2027”. So on 5 December neither harbour zone was open; the bet stays open. Archive: https://web.archive.org/web/20261217121421/https://www.kk.dk/nyheder/nu-aabner-koebenhavns-nye-vandkulturhus-kai; local copy (not published) SHA-256 d4986b3e6fabc5050ea6108d1216559051aa54b9332ca1dfd6a4e8184d6fad48. No change to forecasts."
 ---
 
 ## Context

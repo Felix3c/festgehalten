@@ -20,7 +20,9 @@ prognosen:
 ausgang: null
 aufgeloest_am: null
 beleg_ausgang: null
-vermerke: []
+vermerke:
+  - am: 2026-11-28
+    text: "Vermerk, nicht aufgelöst (Dauerlauf, PT33 28.11.2026, über holen.py). Die Mitteilung vom 19.08. nennt weiter nur die Vorhersage (»Die Arbeiten sollen bis voraussichtlich 27. November 2026 abgeschlossen sein.«). Kein Bericht über Abschluss oder Verlängerung bei Stadt, Nordbote oder RP gefunden. verkehrslage.de Düsseldorf Seiten 1–4 listen die Alte Landstraße am 28.11. nicht mehr (früher ja); schwacher Hinweis auf Ende der Sperrung, kein Beleg. Lokale Kopie Mitteilung (nicht veröffentlicht) SHA-256 e02c019c7dea2ecb63c29a84924c8cdb0b793f9569b7b4e11eccd6223221b2f2, verkehrslage-Seite 1 SHA-256 51428ab670f1b712775fecec97a1848bf60f79c91f7bf6a21be79992ec574023. Nachblick PT33-N bis 05.12.2026."
 ---
 
 ## Kontext

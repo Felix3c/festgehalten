@@ -32,6 +32,16 @@ checked again, word for word, on 27 October 2026. Project pages are updated in p
 date of their own. The date a statement was said is the last change of its page in the Council's
 sitemap (read 27 October 2026), converted to Brisbane time.
 
+A new pass on 1 November 2026 read ten Council pages changed since 27 October, by the Council's
+sitemap, and added four bets. One comes from the Lord Mayor's message on the Council website, which
+holds the current message only; it speaks for the Council like the project pages do.
+
+A third pass on 6 November 2026 read thirteen Council pages changed since 1 November, by the
+Council's sitemap, and added three bets (020 to 022) and a note on 011.
+
+A fifth pass on 10 November 2026 read four Council pages changed since 8 November, by the
+Council's sitemap, and added three bets (023 to 025) and a note on 013.
+
 Left out on purpose: road closures and other notices with a fixed end; deadlines for surveys and
 feedback; dates that had already passed on 25 October 2026; and two sentences that
 promise no end (“proposed project completion” for Lambert Road in late 2027, works at Downfall

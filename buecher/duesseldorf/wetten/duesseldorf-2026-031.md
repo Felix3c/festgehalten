@@ -20,7 +20,9 @@ prognosen:
 ausgang: null
 aufgeloest_am: null
 beleg_ausgang: null
-vermerke: []
+vermerke:
+  - am: 2026-12-17
+    text: "Vermerk, keine Auflösung (Claude für den Hüter, Dauerlauf, PT34 2026-12-17). Die Projektseite des Stadtentwässerungsbetriebs, am 2026-12-17 neu geholt, endet weiter mit dem Stand 28.07.2026 und enthält das Zitat wörtlich: »Hier werden die Arbeiten voraussichtlich im Herbst 2026 abgeschlossen sein.« Die Übersicht »Aktuelle Bauprojekte« (duesseldorf.de/kanal/bauprojekte, 2026-12-17) führt die »Kanalsanierung Otto-Petersen-Straße/Heinrichstraße« weiter als laufendes Projekt. Eine Websuche fand keine Meldung, dass die letzte Baugrube in der Grünanlage Vautierstraße/Simrockstraße verfüllt ist. Fehlende Meldung ist kein Beleg für »nicht fertig«; bleibt offen. Nächste Prüfung sucht einen neuen Stand auf der Projektseite oder eine Pressemitteilung. Lokale Kopie beim Hüter (nicht veröffentlicht), SHA-256 47451fb209e68a399f44eed5c00319ee789fb9597b40a1701282bc842b66e1b8."
 ---
 
 ## Kontext

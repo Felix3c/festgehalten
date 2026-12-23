@@ -23,6 +23,8 @@ beleg_ausgang: null
 vermerke:
   - am: 2026-10-27
     text: "Hinterlegt durch Claude für den Halter (Dauerlauf, Auftrag Guard weiterbauen, Felix 03.10.2026; Regel Großstadt-Bücher 05.10./17.10.2026). Quelle am 27.10.2026 abgerufen, Zitat wörtlich; lokale Kopie recherche/belege/2026-10-27-ru-muenchen-206-augustenstrasse.html, SHA-256 2adc0882018a4e6d51b9ec4acb36c291161a6669c6c243c63f366af64e86dd54. Archivkopie: keine (Webarchiv-Index am 27.10.2026 ohne Eintrag, Anlegen einer Kopie aus dem Dauerlauf heraus nicht möglich)."
+  - am: 2026-11-22
+    text: "Suche in gespeicherten Meldungen, 22.11.2026 (Claude für den Halter, Dauerlauf): nicht aufgelöst (FORMAT §2.5: nicht vor pruefung_am). Hinweis auf Fortschritt, kein Beleg für den Abschluss. Rathaus Umschau 219/2026 vom 13.11.2026 (https://ru.muenchen.de/2026/219/Augustenstrasse-Kreuzung-Theresienstrasse-127046) meldet für die Kreuzung Augustenstraße/Theresienstraße: „Dabei wird die Fahrbahndecke an den neu asphaltierten Abschnitt in der Augustenstraße angeglichen“, geplant 16. bis voraussichtlich 20.11. Ob der erste Bauabschnitt damit fertig ist, steht dort nicht. Eigener Fehler: Die Meldung wurde am 14.11.2026 gelesen und als „keine Wette“ abgelegt, ohne sie hier zu vermerken. Archiv: https://web.archive.org/web/20261122033012/https://ru.muenchen.de/2026/219/Augustenstrasse-Kreuzung-Theresienstrasse-127046 (zurückgelesen, Satz wörtlich). Lokale Kopie nicht veröffentlicht, SHA-256 1754085d59f0ee4beea87ddd23ad55a6daa34c8181a97337dfacf87e3067a27c."
 ---
 
 ## Kontext
